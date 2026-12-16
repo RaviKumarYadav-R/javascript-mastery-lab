@@ -3,6 +3,7 @@
 Update this file after each study session. Record evidence, not just hours.
 
 ## Phase checklist
+
 - [ ] Phase 0 — Environment and baseline
 - [ ] Phase 1 — Language foundations
 - [ ] Phase 2 — Data and object model
@@ -13,28 +14,38 @@ Update this file after each study session. Record evidence, not just hours.
 - [ ] Phase 7 — Portfolio projects
 
 ## Weekly review template
-Copy this section each week.
 
 ### Week / dates
-- Study sessions completed:
+- Sessions completed:
 - Concepts recalled without notes:
 - Code shipped (commit links):
 - Tests written:
 - Bugs diagnosed:
-- Biggest misconception corrected:
-- Skill rubric scores (0–3):
-- One thing to revisit:
-- Next week's measurable deliverable:
+- Misconception corrected:
+- Rubric scores (0–3):
+- Topics to revisit:
+- Next measurable deliverable:
 
 ## Mistake log
-| Date | Symptom | Root cause | Fix | Prevention |
+
+| Date | Symptom | Root cause | Fix | Regression test |
 |---|---|---|---|---|
 | | | | | |
 
 ## Project evidence
+
 | Project | Demo / repository link | Tests | Documentation | Status |
 |---|---|---|---|---|
 | CLI task manager | | | | Not started |
 | Browser task board | | | | Not started |
 | Node.js task API | | | | Not started |
 | Integrated capstone | | | | Not started |
+
+## Skill rubric
+
+- 0 — Not attempted.
+- 1 — Can follow a worked example.
+- 2 — Can implement with occasional documentation lookup.
+- 3 — Can implement, test, debug and explain trade-offs independently.
+
+Do not score based on confidence alone; attach a code or explanation artifact.

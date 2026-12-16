@@ -1,79 +1,73 @@
-# Master Roadmap
+# JavaScript Mastery Lab — Engineering Roadmap
 
-This curriculum moves from language fluency to application engineering. Work sequentially; finishing chapters is not the same as demonstrating ability.
+A project-driven path from intermediate JavaScript toward full-stack and AI application engineering. The aim is demonstrable competence: code you can explain, test, debug, review and ship.
 
-## Phase 0 — Environment and baseline
-- Install Node.js 22+, Git, and a code editor.
-- Learn terminal navigation, npm scripts, Git commits and branches.
-- Record a baseline by solving a small array/object task without a tutorial.
-- Deliverable: working local clone and baseline reflection.
+## Operating principles
 
-## Phase 1 — Language foundations
-1. Values, primitive types, typeof, NaN, null, undefined, BigInt and Symbol.
-2. Assignment, references, equality, coercion and truthiness.
-3. Operators, branching, loops, exceptions and input validation.
-4. Functions, parameters, callbacks and higher-order functions.
-5. Lexical scope, hoisting, closures, this, call/apply/bind.
-6. Arrays, objects, destructuring, spread/rest and iteration.
-Gate: implement a tested data-transformation library without copying a tutorial.
+- Build from first principles; do not memorize output snippets.
+- Use current language and runtime documentation when behavior is version-sensitive.
+- Every module ends with an implementation and an evidence-based exit gate.
+- Prefer small coherent commits and review every diff.
+- Learn browser and Node runtimes as distinct host environments.
+- Treat security, accessibility, testing and performance as engineering requirements.
 
-## Phase 2 — Data and object model
-1. Identity, mutation, shallow/deep copying and aliasing.
-2. Map, Set, WeakMap and WeakSet.
-3. Property descriptors, prototypes, inheritance and classes.
-4. Composition, encapsulation and API design.
-Gate: explain object lookup and implement an in-memory repository.
+## Curriculum
 
-## Phase 3 — Runtime and asynchronous JavaScript
-1. Call stack, execution contexts, jobs, tasks and event loop.
-2. Promise states, chaining, error propagation and combinators.
-3. async/await, concurrency limits, cancellation and timeouts.
-4. Fetch, HTTP semantics, retries, backoff and idempotency.
-5. Introductory streams and large-data handling.
-Gate: build a resilient API client and explain its failure modes.
+| Stage | Focus | Evidence |
+|---|---|---|
+| 0 | Environment, Git, Node, baseline assessment | Reproducible local setup |
+| 1 | Values, coercion, control flow, functions, scope, arrays | Pure utility library with tests |
+| 2 | Identity, mutation, copying, Map/Set, prototypes, composition | In-memory repository |
+| 3 | Call stack, event loop, promises, fetch, cancellation, concurrency | Resilient async client |
+| 4 | DOM, events, accessibility, storage, browser security | Keyboard-accessible browser app |
+| 5 | Node, ESM, HTTP, filesystem, testing, tooling | Tested REST API |
+| 6 | Complexity, profiling, architecture, reliability, security | Reviewed and measured codebase |
+| 7 | Portfolio integration and technical communication | Shipped projects and design notes |
 
-## Phase 4 — Browser engineering
-1. DOM selection, creation, updates and rendering costs.
-2. Events, propagation, delegation, forms and accessibility.
-3. Browser storage, cookies, URL APIs and lifecycle.
-4. XSS, safe DOM updates, CORS and browser security boundaries.
-5. Modules, bundling basics and browser debugging.
-Gate: build a usable browser application with keyboard support and tests.
+## Detailed weekly pacing (24 weeks)
 
-## Phase 5 — Node.js and professional tooling
-1. Node runtime, filesystem, process and environment variables.
-2. ESM, package boundaries and dependency management.
-3. HTTP server and REST API fundamentals.
-4. Unit/integration tests, test doubles and coverage limits.
-5. Linting, formatting, debugging, logging and configuration.
-Gate: build a tested API with validation and structured errors.
+- Weeks 1–2: baseline, values, types, equality and coercion.
+- Weeks 3–4: control flow, functions, lexical scope, closures and array transformations.
+- Weeks 5–6: object identity, copying, collections, prototypes and classes.
+- Week 7: composition, encapsulation and module project.
+- Weeks 8–9: execution model, tasks, microtasks and promise semantics.
+- Weeks 10–11: fetch, HTTP failures, cancellation, concurrency and retry policy.
+- Weeks 12–13: DOM, events, forms and accessibility.
+- Weeks 14–15: storage, security boundaries, browser debugging and browser project.
+- Weeks 16–17: Node runtime, ESM, filesystem and streams.
+- Weeks 18–19: HTTP API, validation, tests, logs and tooling.
+- Weeks 20–21: complexity, profiling, architecture, reliability and security review.
+- Weeks 22–24: portfolio projects, capstone, interview practice and technical writing.
 
-## Phase 6 — Engineering judgment
-1. Big-O time/space analysis and profiling.
-2. Separation of concerns, cohesion, coupling and dependency direction.
-3. Reliability: timeouts, retries, graceful failure and observability.
-4. Security: trust boundaries, validation, secrets and dependency risk.
-5. Maintainability: naming, documentation, refactoring and code review.
-Gate: diagnose and improve an intentionally flawed codebase; justify trade-offs.
+Pacing is a planning aid, not a deadline. Spend longer when exit criteria are not met.
 
-## Phase 7 — Portfolio projects
-- Project A: CLI task manager.
-- Project B: browser task board.
-- Project C: Node.js task API.
-- Capstone: connect a browser client to the API; add authentication only after core correctness and security fundamentals.
+## Daily six-hour structure
 
-## Suggested 24-week pacing
-| Weeks | Focus |
-|---|---|
-| 1–4 | Phase 0–1 |
-| 5–7 | Phase 2 |
-| 8–11 | Phase 3 |
-| 12–15 | Phase 4 |
-| 16–19 | Phase 5 |
-| 20–21 | Phase 6 |
-| 22–24 | Portfolio and interview practice |
+1. 90 min — concept study and written explanation.
+2. 150 min — coding from a blank file.
+3. 60 min — tests, debugging and edge cases.
+4. 45 min — retrieval practice and interview explanation.
+5. 15 min — progress log and next deliverable.
 
-At six focused hours per day, use roughly 2 hours learning and notes, 3 hours implementation/debugging, and 1 hour retrieval practice/review. Reduce scope rather than skipping tests.
+## Exit gate
 
-## Advancement rule
-Advance when you can explain, implement, test edge cases, debug a failure, and compare at least one alternative design. Otherwise revisit the topic with a smaller exercise.
+A topic is complete only when you can:
+- explain the mechanism without notes;
+- implement a representative problem unaided;
+- test normal, boundary and invalid cases;
+- debug a deliberately introduced defect;
+- discuss complexity, security or design trade-offs where relevant.
+
+## Next learning layers
+
+After this JavaScript core, continue into TypeScript, React, databases, authentication, deployment, and AI application engineering (model APIs, structured outputs, tool calling, retrieval, evaluation, observability and cost controls). Do not skip language/runtime fundamentals to rush into frameworks.
+
+## Reference policy
+
+Prefer primary documentation for normative behavior:
+- MDN JavaScript Guide: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+- ECMAScript specification: https://tc39.es/ecma262/
+- Node.js documentation: https://nodejs.org/docs/latest/api/
+- Web platform specifications: https://html.spec.whatwg.org/ and https://dom.spec.whatwg.org/
+
+Verify version-specific details against the runtime actually used in this repository.

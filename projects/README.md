@@ -1,18 +1,67 @@
 # Portfolio Projects
 
-Complete these in order. Each project should include a README, requirements, setup instructions, tests, screenshots or a demo where relevant, known limitations and a short design note.
+Build these in order. Each project is a specification, not a copy-paste tutorial. Create a separate directory per project and document setup, decisions, limitations and test commands.
 
-## A — CLI Task Manager
-Build a command-line app to create, list, complete, edit and delete tasks. Persist data to a local JSON file. Validate input and handle corrupt or missing files.
+## Project 1 — CLI Task Manager
 
-## B — Browser Task Board
-Build a browser UI for tasks with filtering, sorting, keyboard interaction and persistence. Keep state updates predictable and render untrusted text safely.
+**Goal:** a robust command-line application that stores tasks in a local JSON file.
 
-## C — Node.js Task API
-Build an HTTP API with CRUD endpoints, validation, meaningful status codes, structured errors and automated tests. Begin with in-memory storage, then add persistent storage as a separate milestone.
+Requirements:
+- Create, list, complete, edit and delete tasks.
+- Validate IDs and user input.
+- Handle missing, malformed and unwritable data files.
+- Keep domain logic separate from CLI parsing and file persistence.
+- Add unit tests for domain rules and integration tests for persistence.
+- Document backup and data-corruption behavior.
 
-## Capstone — Integrated Task System
-Connect the browser client to the API. Include loading, empty, success and error states. Document architecture, trust boundaries, configuration and deployment assumptions.
+Stretch: filters, due dates, sorting, import/export and migration from an older data format.
 
-## Quality gate
-A project is not portfolio-ready merely because it runs on your machine. A reviewer should be able to clone it, understand it, run tests, reproduce its behavior and see your reasoning.
+Acceptance: a fresh clone can run the CLI; invalid input produces useful errors; tests cover empty and corrupted storage.
+
+## Project 2 — Browser Task Board
+
+**Goal:** an accessible single-page task board.
+
+Requirements:
+- Add, edit, complete, delete and filter tasks.
+- Use semantic HTML and keyboard-operable controls.
+- Persist data with a versioned storage format.
+- Render user-provided text safely.
+- Handle storage failures and empty states.
+- Separate state transitions from DOM rendering.
+
+Stretch: drag-and-drop with keyboard alternative, undo, search and import/export.
+
+Acceptance: no mouse required for core workflows; no unsafe HTML insertion; state behavior has automated tests.
+
+## Project 3 — Node.js Task API
+
+**Goal:** expose task operations over HTTP.
+
+Requirements:
+- REST-style routes and appropriate status codes.
+- Request validation at the boundary.
+- Stable error response shape.
+- Persistence abstraction and integration tests.
+- Configuration validation and structured logs.
+- Request size limits and safe error handling.
+
+Stretch: database adapter, pagination, filtering, API versioning and rate limiting.
+
+Acceptance: documented endpoints, automated tests for success and failure paths, no secrets committed.
+
+## Capstone — Integrated Task Platform
+
+Connect the browser application to the API. Add authentication only after authorization boundaries, password/session handling and threat model are understood.
+
+Deliver:
+- Architecture diagram and data-flow explanation.
+- Setup guide and environment example.
+- Unit, integration and end-to-end test strategy.
+- Security review and known limitations.
+- Demo screenshots or recording.
+- Release notes and reproducible deployment instructions.
+
+## Required project documentation
+
+Every project README must include problem statement, user stories, architecture, setup, scripts, API/data contracts, test strategy, trade-offs, security notes, limitations and future work.
