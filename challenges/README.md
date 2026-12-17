@@ -1,32 +1,32 @@
-# Deliberate Practice Challenges
+# Real-World Engineering Challenge Bank
 
-Solve each challenge from a blank file. For each solution, add tests, complexity notes and a short explanation of edge cases.
+## 2,100 scenario-based challenges across 21 tracks
 
-## Fundamentals
-1. Count character frequencies in a string.
-2. Remove duplicates while preserving order.
-3. Group records by a chosen property.
-4. Flatten a nested array to a specified depth.
-5. Implement a stable sort by multiple keys.
+These are implementation assignments, not trivia. Every prompt requires a working solution or concrete technical artifact, tests, failure analysis, trade-off reasoning and production observability.
 
-## Functions and objects
-6. Implement once(fn).
-7. Implement a memoization wrapper for primitive arguments.
-8. Implement a deep equality function for a deliberately limited set of supported types; document limitations.
-9. Build a Map-backed LRU cache with a maximum size.
-10. Implement a small event emitter with on, off and emit.
+## Completion protocol
 
-## Asynchronous programming
-11. Run async tasks with a maximum concurrency.
-12. Add timeout and cancellation to a fetch wrapper.
-13. Retry a request with exponential backoff and jitter under an explicit retry policy.
-14. Implement promise-based sequential processing.
-15. Aggregate results while preserving input order despite different completion times.
+1. Clarify the business goal and constraints.
+2. Identify data ownership, trust boundaries and failure modes.
+3. Implement a minimal working solution.
+4. Test normal, boundary and failure behavior.
+5. Explain alternatives and operational trade-offs.
+6. Record evidence in a commit, test report, benchmark or design decision.
 
-## Engineering reflection
-For every challenge, record:
-- Contract and assumptions.
-- Complexity in time and space.
-- Edge cases.
-- Test strategy.
-- One alternative approach and why you did not choose it.
+| Collection | Tracks | Challenges | File |
+|---|---:|---:|---|
+| 1 | 7 | 700 | [collection-1](./collection-1.md) |
+| 2 | 7 | 700 | [collection-2](./collection-2.md) |
+| 3 | 7 | 700 | [collection-3](./collection-3.md) |
+
+**Verified generated question count: 2100.**
+
+## Quality rubric (100 points)
+
+- Correctness and domain invariants: 25
+- Test quality and failure handling: 20
+- Design clarity and trade-offs: 15
+- Security, privacy and reliability: 15
+- Performance and resource awareness: 10
+- Observability and operability: 10
+- Reproducibility and documentation: 5
