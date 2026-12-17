@@ -1,0 +1,13 @@
+{
+  "name": "javascript-execution-model-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable advanced JavaScript execution model lesson",
+  "scripts": {
+    "test": "node --test",
+    "examples": "node src/run-all.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
