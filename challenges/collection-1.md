@@ -19,7 +19,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0002. Challenge 1.2
 
 **Level:** Beginner (2/10)
 
@@ -36,7 +36,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0003. Challenge 1.3
 
 **Level:** Easy (3/10)
 
@@ -53,7 +53,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0004. Challenge 1.4
 
 **Level:** Easy (4/10)
 
@@ -70,7 +70,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0005. Challenge 1.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -87,7 +87,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0006. Challenge 1.6
 
 **Level:** Intermediate (6/10)
 
@@ -104,7 +104,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0007. Challenge 1.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -121,7 +121,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0008. Challenge 1.8
 
 **Level:** Advanced (8/10)
 
@@ -138,7 +138,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0009. Challenge 1.9
 
 **Level:** Expert (9/10)
 
@@ -155,7 +155,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0010. Challenge 1.10
 
 **Level:** Master (10/10)
 
@@ -172,7 +172,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0011. Challenge 1.11
 
 **Level:** Beginner (1/10)
 
@@ -189,7 +189,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0012. Challenge 1.12
 
 **Level:** Beginner (2/10)
 
@@ -206,7 +206,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0013. Challenge 1.13
 
 **Level:** Easy (3/10)
 
@@ -223,7 +223,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0014. Challenge 1.14
 
 **Level:** Easy (4/10)
 
@@ -240,7 +240,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0015. Challenge 1.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -257,7 +257,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0016. Challenge 1.16
 
 **Level:** Intermediate (6/10)
 
@@ -274,7 +274,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0017. Challenge 1.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -291,7 +291,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0018. Challenge 1.18
 
 **Level:** Advanced (8/10)
 
@@ -308,7 +308,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0019. Challenge 1.19
 
 **Level:** Expert (9/10)
 
@@ -325,7 +325,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0020. Challenge 1.20
 
 **Level:** Master (10/10)
 
@@ -342,7 +342,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0021. Challenge 1.21
 
 **Level:** Beginner (1/10)
 
@@ -359,7 +359,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0022. Challenge 1.22
 
 **Level:** Beginner (2/10)
 
@@ -376,7 +376,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0023. Challenge 1.23
 
 **Level:** Easy (3/10)
 
@@ -393,7 +393,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0024. Challenge 1.24
 
 **Level:** Easy (4/10)
 
@@ -410,7 +410,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0025. Challenge 1.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -427,7 +427,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0026. Challenge 1.26
 
 **Level:** Intermediate (6/10)
 
@@ -444,7 +444,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0027. Challenge 1.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -461,7 +461,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0028. Challenge 1.28
 
 **Level:** Advanced (8/10)
 
@@ -478,7 +478,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0029. Challenge 1.29
 
 **Level:** Expert (9/10)
 
@@ -495,7 +495,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0030. Challenge 1.30
 
 **Level:** Master (10/10)
 
@@ -512,7 +512,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0031. Challenge 1.31
 
 **Level:** Beginner (1/10)
 
@@ -529,7 +529,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0032. Challenge 1.32
 
 **Level:** Beginner (2/10)
 
@@ -546,7 +546,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0033. Challenge 1.33
 
 **Level:** Easy (3/10)
 
@@ -563,7 +563,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0034. Challenge 1.34
 
 **Level:** Easy (4/10)
 
@@ -580,7 +580,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0035. Challenge 1.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -597,7 +597,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0036. Challenge 1.36
 
 **Level:** Intermediate (6/10)
 
@@ -614,7 +614,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0037. Challenge 1.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -631,7 +631,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0038. Challenge 1.38
 
 **Level:** Advanced (8/10)
 
@@ -648,7 +648,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0039. Challenge 1.39
 
 **Level:** Expert (9/10)
 
@@ -665,7 +665,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0040. Challenge 1.40
 
 **Level:** Master (10/10)
 
@@ -682,7 +682,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0041. Challenge 1.41
 
 **Level:** Beginner (1/10)
 
@@ -699,7 +699,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0042. Challenge 1.42
 
 **Level:** Beginner (2/10)
 
@@ -716,7 +716,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0043. Challenge 1.43
 
 **Level:** Easy (3/10)
 
@@ -733,7 +733,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0044. Challenge 1.44
 
 **Level:** Easy (4/10)
 
@@ -750,7 +750,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0045. Challenge 1.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -767,7 +767,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0046. Challenge 1.46
 
 **Level:** Intermediate (6/10)
 
@@ -784,7 +784,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0047. Challenge 1.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -801,7 +801,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0048. Challenge 1.48
 
 **Level:** Advanced (8/10)
 
@@ -818,7 +818,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0049. Challenge 1.49
 
 **Level:** Expert (9/10)
 
@@ -835,7 +835,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0050. Challenge 1.50
 
 **Level:** Master (10/10)
 
@@ -852,7 +852,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0051. Challenge 1.51
 
 **Level:** Beginner (1/10)
 
@@ -869,7 +869,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0052. Challenge 1.52
 
 **Level:** Beginner (2/10)
 
@@ -886,7 +886,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0053. Challenge 1.53
 
 **Level:** Easy (3/10)
 
@@ -903,7 +903,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0054. Challenge 1.54
 
 **Level:** Easy (4/10)
 
@@ -920,7 +920,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0055. Challenge 1.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -937,7 +937,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0056. Challenge 1.56
 
 **Level:** Intermediate (6/10)
 
@@ -954,7 +954,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0057. Challenge 1.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -971,7 +971,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0058. Challenge 1.58
 
 **Level:** Advanced (8/10)
 
@@ -988,7 +988,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0059. Challenge 1.59
 
 **Level:** Expert (9/10)
 
@@ -1005,7 +1005,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0060. Challenge 1.60
 
 **Level:** Master (10/10)
 
@@ -1022,7 +1022,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0061. Challenge 1.61
 
 **Level:** Beginner (1/10)
 
@@ -1039,7 +1039,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0062. Challenge 1.62
 
 **Level:** Beginner (2/10)
 
@@ -1056,7 +1056,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0063. Challenge 1.63
 
 **Level:** Easy (3/10)
 
@@ -1073,7 +1073,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0064. Challenge 1.64
 
 **Level:** Easy (4/10)
 
@@ -1090,7 +1090,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0065. Challenge 1.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -1107,7 +1107,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0066. Challenge 1.66
 
 **Level:** Intermediate (6/10)
 
@@ -1124,7 +1124,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0067. Challenge 1.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -1141,7 +1141,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0068. Challenge 1.68
 
 **Level:** Advanced (8/10)
 
@@ -1158,7 +1158,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0069. Challenge 1.69
 
 **Level:** Expert (9/10)
 
@@ -1175,7 +1175,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0070. Challenge 1.70
 
 **Level:** Master (10/10)
 
@@ -1192,7 +1192,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0071. Challenge 1.71
 
 **Level:** Beginner (1/10)
 
@@ -1209,7 +1209,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0072. Challenge 1.72
 
 **Level:** Beginner (2/10)
 
@@ -1226,7 +1226,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0073. Challenge 1.73
 
 **Level:** Easy (3/10)
 
@@ -1243,7 +1243,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0074. Challenge 1.74
 
 **Level:** Easy (4/10)
 
@@ -1260,7 +1260,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0075. Challenge 1.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -1277,7 +1277,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0076. Challenge 1.76
 
 **Level:** Intermediate (6/10)
 
@@ -1294,7 +1294,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0077. Challenge 1.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -1311,7 +1311,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0078. Challenge 1.78
 
 **Level:** Advanced (8/10)
 
@@ -1328,7 +1328,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0079. Challenge 1.79
 
 **Level:** Expert (9/10)
 
@@ -1345,7 +1345,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0080. Challenge 1.80
 
 **Level:** Master (10/10)
 
@@ -1362,7 +1362,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0081. Challenge 1.81
 
 **Level:** Beginner (1/10)
 
@@ -1379,7 +1379,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0082. Challenge 1.82
 
 **Level:** Beginner (2/10)
 
@@ -1396,7 +1396,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0083. Challenge 1.83
 
 **Level:** Easy (3/10)
 
@@ -1413,7 +1413,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0084. Challenge 1.84
 
 **Level:** Easy (4/10)
 
@@ -1430,7 +1430,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0085. Challenge 1.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -1447,7 +1447,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0086. Challenge 1.86
 
 **Level:** Intermediate (6/10)
 
@@ -1464,7 +1464,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0087. Challenge 1.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -1481,7 +1481,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0088. Challenge 1.88
 
 **Level:** Advanced (8/10)
 
@@ -1498,7 +1498,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0089. Challenge 1.89
 
 **Level:** Expert (9/10)
 
@@ -1515,7 +1515,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0090. Challenge 1.90
 
 **Level:** Master (10/10)
 
@@ -1532,7 +1532,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0091. Challenge 1.91
 
 **Level:** Beginner (1/10)
 
@@ -1549,7 +1549,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0092. Challenge 1.92
 
 **Level:** Beginner (2/10)
 
@@ -1566,7 +1566,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0093. Challenge 1.93
 
 **Level:** Easy (3/10)
 
@@ -1583,7 +1583,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0094. Challenge 1.94
 
 **Level:** Easy (4/10)
 
@@ -1600,7 +1600,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0095. Challenge 1.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -1617,7 +1617,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0096. Challenge 1.96
 
 **Level:** Intermediate (6/10)
 
@@ -1634,7 +1634,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0097. Challenge 1.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -1651,7 +1651,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0098. Challenge 1.98
 
 **Level:** Advanced (8/10)
 
@@ -1668,7 +1668,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0099. Challenge 1.99
 
 **Level:** Expert (9/10)
 
@@ -1685,7 +1685,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0100. Challenge 1.100
 
 **Level:** Master (10/10)
 
@@ -1702,7 +1702,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 1.1
+### 0101. Challenge 2.1
 
 **Level:** Beginner (1/10)
 
@@ -1719,7 +1719,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0102. Challenge 2.2
 
 **Level:** Beginner (2/10)
 
@@ -1736,7 +1736,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0103. Challenge 2.3
 
 **Level:** Easy (3/10)
 
@@ -1753,7 +1753,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0104. Challenge 2.4
 
 **Level:** Easy (4/10)
 
@@ -1770,7 +1770,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0105. Challenge 2.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -1787,7 +1787,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0106. Challenge 2.6
 
 **Level:** Intermediate (6/10)
 
@@ -1804,7 +1804,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0107. Challenge 2.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -1821,7 +1821,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0108. Challenge 2.8
 
 **Level:** Advanced (8/10)
 
@@ -1838,7 +1838,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0109. Challenge 2.9
 
 **Level:** Expert (9/10)
 
@@ -1855,7 +1855,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0110. Challenge 2.10
 
 **Level:** Master (10/10)
 
@@ -1872,7 +1872,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0111. Challenge 2.11
 
 **Level:** Beginner (1/10)
 
@@ -1889,7 +1889,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0112. Challenge 2.12
 
 **Level:** Beginner (2/10)
 
@@ -1906,7 +1906,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0113. Challenge 2.13
 
 **Level:** Easy (3/10)
 
@@ -1923,7 +1923,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0114. Challenge 2.14
 
 **Level:** Easy (4/10)
 
@@ -1940,7 +1940,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0115. Challenge 2.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -1957,7 +1957,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0116. Challenge 2.16
 
 **Level:** Intermediate (6/10)
 
@@ -1974,7 +1974,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0117. Challenge 2.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -1991,7 +1991,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0118. Challenge 2.18
 
 **Level:** Advanced (8/10)
 
@@ -2008,7 +2008,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0119. Challenge 2.19
 
 **Level:** Expert (9/10)
 
@@ -2025,7 +2025,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0120. Challenge 2.20
 
 **Level:** Master (10/10)
 
@@ -2042,7 +2042,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0121. Challenge 2.21
 
 **Level:** Beginner (1/10)
 
@@ -2059,7 +2059,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0122. Challenge 2.22
 
 **Level:** Beginner (2/10)
 
@@ -2076,7 +2076,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0123. Challenge 2.23
 
 **Level:** Easy (3/10)
 
@@ -2093,7 +2093,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0124. Challenge 2.24
 
 **Level:** Easy (4/10)
 
@@ -2110,7 +2110,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0125. Challenge 2.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -2127,7 +2127,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0126. Challenge 2.26
 
 **Level:** Intermediate (6/10)
 
@@ -2144,7 +2144,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0127. Challenge 2.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -2161,7 +2161,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0128. Challenge 2.28
 
 **Level:** Advanced (8/10)
 
@@ -2178,7 +2178,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0129. Challenge 2.29
 
 **Level:** Expert (9/10)
 
@@ -2195,7 +2195,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0130. Challenge 2.30
 
 **Level:** Master (10/10)
 
@@ -2212,7 +2212,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0131. Challenge 2.31
 
 **Level:** Beginner (1/10)
 
@@ -2229,7 +2229,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0132. Challenge 2.32
 
 **Level:** Beginner (2/10)
 
@@ -2246,7 +2246,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0133. Challenge 2.33
 
 **Level:** Easy (3/10)
 
@@ -2263,7 +2263,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0134. Challenge 2.34
 
 **Level:** Easy (4/10)
 
@@ -2280,7 +2280,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0135. Challenge 2.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -2297,7 +2297,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0136. Challenge 2.36
 
 **Level:** Intermediate (6/10)
 
@@ -2314,7 +2314,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0137. Challenge 2.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -2331,7 +2331,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0138. Challenge 2.38
 
 **Level:** Advanced (8/10)
 
@@ -2348,7 +2348,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0139. Challenge 2.39
 
 **Level:** Expert (9/10)
 
@@ -2365,7 +2365,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0140. Challenge 2.40
 
 **Level:** Master (10/10)
 
@@ -2382,7 +2382,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0141. Challenge 2.41
 
 **Level:** Beginner (1/10)
 
@@ -2399,7 +2399,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0142. Challenge 2.42
 
 **Level:** Beginner (2/10)
 
@@ -2416,7 +2416,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0143. Challenge 2.43
 
 **Level:** Easy (3/10)
 
@@ -2433,7 +2433,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0144. Challenge 2.44
 
 **Level:** Easy (4/10)
 
@@ -2450,7 +2450,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0145. Challenge 2.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -2467,7 +2467,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0146. Challenge 2.46
 
 **Level:** Intermediate (6/10)
 
@@ -2484,7 +2484,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0147. Challenge 2.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -2501,7 +2501,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0148. Challenge 2.48
 
 **Level:** Advanced (8/10)
 
@@ -2518,7 +2518,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0149. Challenge 2.49
 
 **Level:** Expert (9/10)
 
@@ -2535,7 +2535,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0150. Challenge 2.50
 
 **Level:** Master (10/10)
 
@@ -2552,7 +2552,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0151. Challenge 2.51
 
 **Level:** Beginner (1/10)
 
@@ -2569,7 +2569,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0152. Challenge 2.52
 
 **Level:** Beginner (2/10)
 
@@ -2586,7 +2586,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0153. Challenge 2.53
 
 **Level:** Easy (3/10)
 
@@ -2603,7 +2603,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0154. Challenge 2.54
 
 **Level:** Easy (4/10)
 
@@ -2620,7 +2620,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0155. Challenge 2.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -2637,7 +2637,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0156. Challenge 2.56
 
 **Level:** Intermediate (6/10)
 
@@ -2654,7 +2654,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0157. Challenge 2.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -2671,7 +2671,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0158. Challenge 2.58
 
 **Level:** Advanced (8/10)
 
@@ -2688,7 +2688,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0159. Challenge 2.59
 
 **Level:** Expert (9/10)
 
@@ -2705,7 +2705,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0160. Challenge 2.60
 
 **Level:** Master (10/10)
 
@@ -2722,7 +2722,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0161. Challenge 2.61
 
 **Level:** Beginner (1/10)
 
@@ -2739,7 +2739,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0162. Challenge 2.62
 
 **Level:** Beginner (2/10)
 
@@ -2756,7 +2756,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0163. Challenge 2.63
 
 **Level:** Easy (3/10)
 
@@ -2773,7 +2773,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0164. Challenge 2.64
 
 **Level:** Easy (4/10)
 
@@ -2790,7 +2790,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0165. Challenge 2.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -2807,7 +2807,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0166. Challenge 2.66
 
 **Level:** Intermediate (6/10)
 
@@ -2824,7 +2824,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0167. Challenge 2.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -2841,7 +2841,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0168. Challenge 2.68
 
 **Level:** Advanced (8/10)
 
@@ -2858,7 +2858,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0169. Challenge 2.69
 
 **Level:** Expert (9/10)
 
@@ -2875,7 +2875,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0170. Challenge 2.70
 
 **Level:** Master (10/10)
 
@@ -2892,7 +2892,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0171. Challenge 2.71
 
 **Level:** Beginner (1/10)
 
@@ -2909,7 +2909,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0172. Challenge 2.72
 
 **Level:** Beginner (2/10)
 
@@ -2926,7 +2926,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0173. Challenge 2.73
 
 **Level:** Easy (3/10)
 
@@ -2943,7 +2943,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0174. Challenge 2.74
 
 **Level:** Easy (4/10)
 
@@ -2960,7 +2960,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0175. Challenge 2.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -2977,7 +2977,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0176. Challenge 2.76
 
 **Level:** Intermediate (6/10)
 
@@ -2994,7 +2994,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0177. Challenge 2.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -3011,7 +3011,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0178. Challenge 2.78
 
 **Level:** Advanced (8/10)
 
@@ -3028,7 +3028,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0179. Challenge 2.79
 
 **Level:** Expert (9/10)
 
@@ -3045,7 +3045,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0180. Challenge 2.80
 
 **Level:** Master (10/10)
 
@@ -3062,7 +3062,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0181. Challenge 2.81
 
 **Level:** Beginner (1/10)
 
@@ -3079,7 +3079,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0182. Challenge 2.82
 
 **Level:** Beginner (2/10)
 
@@ -3096,7 +3096,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0183. Challenge 2.83
 
 **Level:** Easy (3/10)
 
@@ -3113,7 +3113,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0184. Challenge 2.84
 
 **Level:** Easy (4/10)
 
@@ -3130,7 +3130,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0185. Challenge 2.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -3147,7 +3147,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0186. Challenge 2.86
 
 **Level:** Intermediate (6/10)
 
@@ -3164,7 +3164,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0187. Challenge 2.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -3181,7 +3181,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0188. Challenge 2.88
 
 **Level:** Advanced (8/10)
 
@@ -3198,7 +3198,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0189. Challenge 2.89
 
 **Level:** Expert (9/10)
 
@@ -3215,7 +3215,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0190. Challenge 2.90
 
 **Level:** Master (10/10)
 
@@ -3232,7 +3232,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0191. Challenge 2.91
 
 **Level:** Beginner (1/10)
 
@@ -3249,7 +3249,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0192. Challenge 2.92
 
 **Level:** Beginner (2/10)
 
@@ -3266,7 +3266,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0193. Challenge 2.93
 
 **Level:** Easy (3/10)
 
@@ -3283,7 +3283,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0194. Challenge 2.94
 
 **Level:** Easy (4/10)
 
@@ -3300,7 +3300,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0195. Challenge 2.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -3317,7 +3317,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0196. Challenge 2.96
 
 **Level:** Intermediate (6/10)
 
@@ -3334,7 +3334,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0197. Challenge 2.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -3351,7 +3351,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0198. Challenge 2.98
 
 **Level:** Advanced (8/10)
 
@@ -3368,7 +3368,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0199. Challenge 2.99
 
 **Level:** Expert (9/10)
 
@@ -3385,7 +3385,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0200. Challenge 2.100
 
 **Level:** Master (10/10)
 
@@ -3402,7 +3402,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 1.1
+### 0201. Challenge 3.1
 
 **Level:** Beginner (1/10)
 
@@ -3419,7 +3419,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0202. Challenge 3.2
 
 **Level:** Beginner (2/10)
 
@@ -3436,7 +3436,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0203. Challenge 3.3
 
 **Level:** Easy (3/10)
 
@@ -3453,7 +3453,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0204. Challenge 3.4
 
 **Level:** Easy (4/10)
 
@@ -3470,7 +3470,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0205. Challenge 3.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -3487,7 +3487,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0206. Challenge 3.6
 
 **Level:** Intermediate (6/10)
 
@@ -3504,7 +3504,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0207. Challenge 3.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -3521,7 +3521,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0208. Challenge 3.8
 
 **Level:** Advanced (8/10)
 
@@ -3538,7 +3538,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0209. Challenge 3.9
 
 **Level:** Expert (9/10)
 
@@ -3555,7 +3555,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0210. Challenge 3.10
 
 **Level:** Master (10/10)
 
@@ -3572,7 +3572,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0211. Challenge 3.11
 
 **Level:** Beginner (1/10)
 
@@ -3589,7 +3589,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0212. Challenge 3.12
 
 **Level:** Beginner (2/10)
 
@@ -3606,7 +3606,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0213. Challenge 3.13
 
 **Level:** Easy (3/10)
 
@@ -3623,7 +3623,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0214. Challenge 3.14
 
 **Level:** Easy (4/10)
 
@@ -3640,7 +3640,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0215. Challenge 3.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -3657,7 +3657,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0216. Challenge 3.16
 
 **Level:** Intermediate (6/10)
 
@@ -3674,7 +3674,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0217. Challenge 3.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -3691,7 +3691,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0218. Challenge 3.18
 
 **Level:** Advanced (8/10)
 
@@ -3708,7 +3708,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0219. Challenge 3.19
 
 **Level:** Expert (9/10)
 
@@ -3725,7 +3725,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0220. Challenge 3.20
 
 **Level:** Master (10/10)
 
@@ -3742,7 +3742,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0221. Challenge 3.21
 
 **Level:** Beginner (1/10)
 
@@ -3759,7 +3759,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0222. Challenge 3.22
 
 **Level:** Beginner (2/10)
 
@@ -3776,7 +3776,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0223. Challenge 3.23
 
 **Level:** Easy (3/10)
 
@@ -3793,7 +3793,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0224. Challenge 3.24
 
 **Level:** Easy (4/10)
 
@@ -3810,7 +3810,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0225. Challenge 3.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -3827,7 +3827,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0226. Challenge 3.26
 
 **Level:** Intermediate (6/10)
 
@@ -3844,7 +3844,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0227. Challenge 3.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -3861,7 +3861,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0228. Challenge 3.28
 
 **Level:** Advanced (8/10)
 
@@ -3878,7 +3878,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0229. Challenge 3.29
 
 **Level:** Expert (9/10)
 
@@ -3895,7 +3895,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0230. Challenge 3.30
 
 **Level:** Master (10/10)
 
@@ -3912,7 +3912,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0231. Challenge 3.31
 
 **Level:** Beginner (1/10)
 
@@ -3929,7 +3929,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0232. Challenge 3.32
 
 **Level:** Beginner (2/10)
 
@@ -3946,7 +3946,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0233. Challenge 3.33
 
 **Level:** Easy (3/10)
 
@@ -3963,7 +3963,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0234. Challenge 3.34
 
 **Level:** Easy (4/10)
 
@@ -3980,7 +3980,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0235. Challenge 3.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -3997,7 +3997,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0236. Challenge 3.36
 
 **Level:** Intermediate (6/10)
 
@@ -4014,7 +4014,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0237. Challenge 3.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -4031,7 +4031,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0238. Challenge 3.38
 
 **Level:** Advanced (8/10)
 
@@ -4048,7 +4048,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0239. Challenge 3.39
 
 **Level:** Expert (9/10)
 
@@ -4065,7 +4065,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0240. Challenge 3.40
 
 **Level:** Master (10/10)
 
@@ -4082,7 +4082,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0241. Challenge 3.41
 
 **Level:** Beginner (1/10)
 
@@ -4099,7 +4099,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0242. Challenge 3.42
 
 **Level:** Beginner (2/10)
 
@@ -4116,7 +4116,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0243. Challenge 3.43
 
 **Level:** Easy (3/10)
 
@@ -4133,7 +4133,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0244. Challenge 3.44
 
 **Level:** Easy (4/10)
 
@@ -4150,7 +4150,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0245. Challenge 3.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -4167,7 +4167,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0246. Challenge 3.46
 
 **Level:** Intermediate (6/10)
 
@@ -4184,7 +4184,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0247. Challenge 3.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -4201,7 +4201,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0248. Challenge 3.48
 
 **Level:** Advanced (8/10)
 
@@ -4218,7 +4218,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0249. Challenge 3.49
 
 **Level:** Expert (9/10)
 
@@ -4235,7 +4235,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0250. Challenge 3.50
 
 **Level:** Master (10/10)
 
@@ -4252,7 +4252,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0251. Challenge 3.51
 
 **Level:** Beginner (1/10)
 
@@ -4269,7 +4269,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0252. Challenge 3.52
 
 **Level:** Beginner (2/10)
 
@@ -4286,7 +4286,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0253. Challenge 3.53
 
 **Level:** Easy (3/10)
 
@@ -4303,7 +4303,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0254. Challenge 3.54
 
 **Level:** Easy (4/10)
 
@@ -4320,7 +4320,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0255. Challenge 3.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -4337,7 +4337,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0256. Challenge 3.56
 
 **Level:** Intermediate (6/10)
 
@@ -4354,7 +4354,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0257. Challenge 3.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -4371,7 +4371,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0258. Challenge 3.58
 
 **Level:** Advanced (8/10)
 
@@ -4388,7 +4388,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0259. Challenge 3.59
 
 **Level:** Expert (9/10)
 
@@ -4405,7 +4405,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0260. Challenge 3.60
 
 **Level:** Master (10/10)
 
@@ -4422,7 +4422,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0261. Challenge 3.61
 
 **Level:** Beginner (1/10)
 
@@ -4439,7 +4439,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0262. Challenge 3.62
 
 **Level:** Beginner (2/10)
 
@@ -4456,7 +4456,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0263. Challenge 3.63
 
 **Level:** Easy (3/10)
 
@@ -4473,7 +4473,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0264. Challenge 3.64
 
 **Level:** Easy (4/10)
 
@@ -4490,7 +4490,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0265. Challenge 3.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -4507,7 +4507,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0266. Challenge 3.66
 
 **Level:** Intermediate (6/10)
 
@@ -4524,7 +4524,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0267. Challenge 3.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -4541,7 +4541,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0268. Challenge 3.68
 
 **Level:** Advanced (8/10)
 
@@ -4558,7 +4558,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0269. Challenge 3.69
 
 **Level:** Expert (9/10)
 
@@ -4575,7 +4575,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0270. Challenge 3.70
 
 **Level:** Master (10/10)
 
@@ -4592,7 +4592,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0271. Challenge 3.71
 
 **Level:** Beginner (1/10)
 
@@ -4609,7 +4609,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0272. Challenge 3.72
 
 **Level:** Beginner (2/10)
 
@@ -4626,7 +4626,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0273. Challenge 3.73
 
 **Level:** Easy (3/10)
 
@@ -4643,7 +4643,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0274. Challenge 3.74
 
 **Level:** Easy (4/10)
 
@@ -4660,7 +4660,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0275. Challenge 3.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -4677,7 +4677,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0276. Challenge 3.76
 
 **Level:** Intermediate (6/10)
 
@@ -4694,7 +4694,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0277. Challenge 3.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -4711,7 +4711,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0278. Challenge 3.78
 
 **Level:** Advanced (8/10)
 
@@ -4728,7 +4728,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0279. Challenge 3.79
 
 **Level:** Expert (9/10)
 
@@ -4745,7 +4745,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0280. Challenge 3.80
 
 **Level:** Master (10/10)
 
@@ -4762,7 +4762,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0281. Challenge 3.81
 
 **Level:** Beginner (1/10)
 
@@ -4779,7 +4779,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0282. Challenge 3.82
 
 **Level:** Beginner (2/10)
 
@@ -4796,7 +4796,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0283. Challenge 3.83
 
 **Level:** Easy (3/10)
 
@@ -4813,7 +4813,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0284. Challenge 3.84
 
 **Level:** Easy (4/10)
 
@@ -4830,7 +4830,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0285. Challenge 3.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -4847,7 +4847,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0286. Challenge 3.86
 
 **Level:** Intermediate (6/10)
 
@@ -4864,7 +4864,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0287. Challenge 3.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -4881,7 +4881,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0288. Challenge 3.88
 
 **Level:** Advanced (8/10)
 
@@ -4898,7 +4898,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0289. Challenge 3.89
 
 **Level:** Expert (9/10)
 
@@ -4915,7 +4915,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0290. Challenge 3.90
 
 **Level:** Master (10/10)
 
@@ -4932,7 +4932,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0291. Challenge 3.91
 
 **Level:** Beginner (1/10)
 
@@ -4949,7 +4949,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0292. Challenge 3.92
 
 **Level:** Beginner (2/10)
 
@@ -4966,7 +4966,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0293. Challenge 3.93
 
 **Level:** Easy (3/10)
 
@@ -4983,7 +4983,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0294. Challenge 3.94
 
 **Level:** Easy (4/10)
 
@@ -5000,7 +5000,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0295. Challenge 3.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -5017,7 +5017,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0296. Challenge 3.96
 
 **Level:** Intermediate (6/10)
 
@@ -5034,7 +5034,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0297. Challenge 3.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -5051,7 +5051,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0298. Challenge 3.98
 
 **Level:** Advanced (8/10)
 
@@ -5068,7 +5068,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0299. Challenge 3.99
 
 **Level:** Expert (9/10)
 
@@ -5085,7 +5085,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0300. Challenge 3.100
 
 **Level:** Master (10/10)
 
@@ -5102,7 +5102,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 1.1
+### 0301. Challenge 4.1
 
 **Level:** Beginner (1/10)
 
@@ -5119,7 +5119,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0302. Challenge 4.2
 
 **Level:** Beginner (2/10)
 
@@ -5136,7 +5136,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0303. Challenge 4.3
 
 **Level:** Easy (3/10)
 
@@ -5153,7 +5153,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0304. Challenge 4.4
 
 **Level:** Easy (4/10)
 
@@ -5170,7 +5170,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0305. Challenge 4.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -5187,7 +5187,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0306. Challenge 4.6
 
 **Level:** Intermediate (6/10)
 
@@ -5204,7 +5204,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0307. Challenge 4.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -5221,7 +5221,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0308. Challenge 4.8
 
 **Level:** Advanced (8/10)
 
@@ -5238,7 +5238,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0309. Challenge 4.9
 
 **Level:** Expert (9/10)
 
@@ -5255,7 +5255,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0310. Challenge 4.10
 
 **Level:** Master (10/10)
 
@@ -5272,7 +5272,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0311. Challenge 4.11
 
 **Level:** Beginner (1/10)
 
@@ -5289,7 +5289,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0312. Challenge 4.12
 
 **Level:** Beginner (2/10)
 
@@ -5306,7 +5306,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0313. Challenge 4.13
 
 **Level:** Easy (3/10)
 
@@ -5323,7 +5323,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0314. Challenge 4.14
 
 **Level:** Easy (4/10)
 
@@ -5340,7 +5340,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0315. Challenge 4.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -5357,7 +5357,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0316. Challenge 4.16
 
 **Level:** Intermediate (6/10)
 
@@ -5374,7 +5374,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0317. Challenge 4.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -5391,7 +5391,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0318. Challenge 4.18
 
 **Level:** Advanced (8/10)
 
@@ -5408,7 +5408,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0319. Challenge 4.19
 
 **Level:** Expert (9/10)
 
@@ -5425,7 +5425,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0320. Challenge 4.20
 
 **Level:** Master (10/10)
 
@@ -5442,7 +5442,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0321. Challenge 4.21
 
 **Level:** Beginner (1/10)
 
@@ -5459,7 +5459,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0322. Challenge 4.22
 
 **Level:** Beginner (2/10)
 
@@ -5476,7 +5476,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0323. Challenge 4.23
 
 **Level:** Easy (3/10)
 
@@ -5493,7 +5493,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0324. Challenge 4.24
 
 **Level:** Easy (4/10)
 
@@ -5510,7 +5510,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0325. Challenge 4.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -5527,7 +5527,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0326. Challenge 4.26
 
 **Level:** Intermediate (6/10)
 
@@ -5544,7 +5544,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0327. Challenge 4.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -5561,7 +5561,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0328. Challenge 4.28
 
 **Level:** Advanced (8/10)
 
@@ -5578,7 +5578,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0329. Challenge 4.29
 
 **Level:** Expert (9/10)
 
@@ -5595,7 +5595,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0330. Challenge 4.30
 
 **Level:** Master (10/10)
 
@@ -5612,7 +5612,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0331. Challenge 4.31
 
 **Level:** Beginner (1/10)
 
@@ -5629,7 +5629,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0332. Challenge 4.32
 
 **Level:** Beginner (2/10)
 
@@ -5646,7 +5646,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0333. Challenge 4.33
 
 **Level:** Easy (3/10)
 
@@ -5663,7 +5663,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0334. Challenge 4.34
 
 **Level:** Easy (4/10)
 
@@ -5680,7 +5680,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0335. Challenge 4.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -5697,7 +5697,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0336. Challenge 4.36
 
 **Level:** Intermediate (6/10)
 
@@ -5714,7 +5714,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0337. Challenge 4.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -5731,7 +5731,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0338. Challenge 4.38
 
 **Level:** Advanced (8/10)
 
@@ -5748,7 +5748,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0339. Challenge 4.39
 
 **Level:** Expert (9/10)
 
@@ -5765,7 +5765,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0340. Challenge 4.40
 
 **Level:** Master (10/10)
 
@@ -5782,7 +5782,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0341. Challenge 4.41
 
 **Level:** Beginner (1/10)
 
@@ -5799,7 +5799,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0342. Challenge 4.42
 
 **Level:** Beginner (2/10)
 
@@ -5816,7 +5816,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0343. Challenge 4.43
 
 **Level:** Easy (3/10)
 
@@ -5833,7 +5833,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0344. Challenge 4.44
 
 **Level:** Easy (4/10)
 
@@ -5850,7 +5850,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0345. Challenge 4.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -5867,7 +5867,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0346. Challenge 4.46
 
 **Level:** Intermediate (6/10)
 
@@ -5884,7 +5884,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0347. Challenge 4.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -5901,7 +5901,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0348. Challenge 4.48
 
 **Level:** Advanced (8/10)
 
@@ -5918,7 +5918,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0349. Challenge 4.49
 
 **Level:** Expert (9/10)
 
@@ -5935,7 +5935,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0350. Challenge 4.50
 
 **Level:** Master (10/10)
 
@@ -5952,7 +5952,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0351. Challenge 4.51
 
 **Level:** Beginner (1/10)
 
@@ -5969,7 +5969,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0352. Challenge 4.52
 
 **Level:** Beginner (2/10)
 
@@ -5986,7 +5986,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0353. Challenge 4.53
 
 **Level:** Easy (3/10)
 
@@ -6003,7 +6003,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0354. Challenge 4.54
 
 **Level:** Easy (4/10)
 
@@ -6020,7 +6020,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0355. Challenge 4.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -6037,7 +6037,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0356. Challenge 4.56
 
 **Level:** Intermediate (6/10)
 
@@ -6054,7 +6054,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0357. Challenge 4.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -6071,7 +6071,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0358. Challenge 4.58
 
 **Level:** Advanced (8/10)
 
@@ -6088,7 +6088,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0359. Challenge 4.59
 
 **Level:** Expert (9/10)
 
@@ -6105,7 +6105,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0360. Challenge 4.60
 
 **Level:** Master (10/10)
 
@@ -6122,7 +6122,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0361. Challenge 4.61
 
 **Level:** Beginner (1/10)
 
@@ -6139,7 +6139,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0362. Challenge 4.62
 
 **Level:** Beginner (2/10)
 
@@ -6156,7 +6156,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0363. Challenge 4.63
 
 **Level:** Easy (3/10)
 
@@ -6173,7 +6173,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0364. Challenge 4.64
 
 **Level:** Easy (4/10)
 
@@ -6190,7 +6190,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0365. Challenge 4.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -6207,7 +6207,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0366. Challenge 4.66
 
 **Level:** Intermediate (6/10)
 
@@ -6224,7 +6224,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0367. Challenge 4.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -6241,7 +6241,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0368. Challenge 4.68
 
 **Level:** Advanced (8/10)
 
@@ -6258,7 +6258,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0369. Challenge 4.69
 
 **Level:** Expert (9/10)
 
@@ -6275,7 +6275,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0370. Challenge 4.70
 
 **Level:** Master (10/10)
 
@@ -6292,7 +6292,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0371. Challenge 4.71
 
 **Level:** Beginner (1/10)
 
@@ -6309,7 +6309,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0372. Challenge 4.72
 
 **Level:** Beginner (2/10)
 
@@ -6326,7 +6326,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0373. Challenge 4.73
 
 **Level:** Easy (3/10)
 
@@ -6343,7 +6343,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0374. Challenge 4.74
 
 **Level:** Easy (4/10)
 
@@ -6360,7 +6360,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0375. Challenge 4.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -6377,7 +6377,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0376. Challenge 4.76
 
 **Level:** Intermediate (6/10)
 
@@ -6394,7 +6394,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0377. Challenge 4.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -6411,7 +6411,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0378. Challenge 4.78
 
 **Level:** Advanced (8/10)
 
@@ -6428,7 +6428,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0379. Challenge 4.79
 
 **Level:** Expert (9/10)
 
@@ -6445,7 +6445,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0380. Challenge 4.80
 
 **Level:** Master (10/10)
 
@@ -6462,7 +6462,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0381. Challenge 4.81
 
 **Level:** Beginner (1/10)
 
@@ -6479,7 +6479,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0382. Challenge 4.82
 
 **Level:** Beginner (2/10)
 
@@ -6496,7 +6496,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0383. Challenge 4.83
 
 **Level:** Easy (3/10)
 
@@ -6513,7 +6513,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0384. Challenge 4.84
 
 **Level:** Easy (4/10)
 
@@ -6530,7 +6530,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0385. Challenge 4.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -6547,7 +6547,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0386. Challenge 4.86
 
 **Level:** Intermediate (6/10)
 
@@ -6564,7 +6564,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0387. Challenge 4.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -6581,7 +6581,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0388. Challenge 4.88
 
 **Level:** Advanced (8/10)
 
@@ -6598,7 +6598,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0389. Challenge 4.89
 
 **Level:** Expert (9/10)
 
@@ -6615,7 +6615,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0390. Challenge 4.90
 
 **Level:** Master (10/10)
 
@@ -6632,7 +6632,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0391. Challenge 4.91
 
 **Level:** Beginner (1/10)
 
@@ -6649,7 +6649,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0392. Challenge 4.92
 
 **Level:** Beginner (2/10)
 
@@ -6666,7 +6666,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0393. Challenge 4.93
 
 **Level:** Easy (3/10)
 
@@ -6683,7 +6683,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0394. Challenge 4.94
 
 **Level:** Easy (4/10)
 
@@ -6700,7 +6700,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0395. Challenge 4.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -6717,7 +6717,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0396. Challenge 4.96
 
 **Level:** Intermediate (6/10)
 
@@ -6734,7 +6734,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0397. Challenge 4.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -6751,7 +6751,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0398. Challenge 4.98
 
 **Level:** Advanced (8/10)
 
@@ -6768,7 +6768,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0399. Challenge 4.99
 
 **Level:** Expert (9/10)
 
@@ -6785,7 +6785,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0400. Challenge 4.100
 
 **Level:** Master (10/10)
 
@@ -6802,7 +6802,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 1.1
+### 0401. Challenge 5.1
 
 **Level:** Beginner (1/10)
 
@@ -6819,7 +6819,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0402. Challenge 5.2
 
 **Level:** Beginner (2/10)
 
@@ -6836,7 +6836,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0403. Challenge 5.3
 
 **Level:** Easy (3/10)
 
@@ -6853,7 +6853,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0404. Challenge 5.4
 
 **Level:** Easy (4/10)
 
@@ -6870,7 +6870,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0405. Challenge 5.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -6887,7 +6887,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0406. Challenge 5.6
 
 **Level:** Intermediate (6/10)
 
@@ -6904,7 +6904,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0407. Challenge 5.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -6921,7 +6921,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0408. Challenge 5.8
 
 **Level:** Advanced (8/10)
 
@@ -6938,7 +6938,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0409. Challenge 5.9
 
 **Level:** Expert (9/10)
 
@@ -6955,7 +6955,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0410. Challenge 5.10
 
 **Level:** Master (10/10)
 
@@ -6972,7 +6972,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0411. Challenge 5.11
 
 **Level:** Beginner (1/10)
 
@@ -6989,7 +6989,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0412. Challenge 5.12
 
 **Level:** Beginner (2/10)
 
@@ -7006,7 +7006,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0413. Challenge 5.13
 
 **Level:** Easy (3/10)
 
@@ -7023,7 +7023,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0414. Challenge 5.14
 
 **Level:** Easy (4/10)
 
@@ -7040,7 +7040,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0415. Challenge 5.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -7057,7 +7057,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0416. Challenge 5.16
 
 **Level:** Intermediate (6/10)
 
@@ -7074,7 +7074,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0417. Challenge 5.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -7091,7 +7091,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0418. Challenge 5.18
 
 **Level:** Advanced (8/10)
 
@@ -7108,7 +7108,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0419. Challenge 5.19
 
 **Level:** Expert (9/10)
 
@@ -7125,7 +7125,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0420. Challenge 5.20
 
 **Level:** Master (10/10)
 
@@ -7142,7 +7142,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0421. Challenge 5.21
 
 **Level:** Beginner (1/10)
 
@@ -7159,7 +7159,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0422. Challenge 5.22
 
 **Level:** Beginner (2/10)
 
@@ -7176,7 +7176,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0423. Challenge 5.23
 
 **Level:** Easy (3/10)
 
@@ -7193,7 +7193,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0424. Challenge 5.24
 
 **Level:** Easy (4/10)
 
@@ -7210,7 +7210,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0425. Challenge 5.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -7227,7 +7227,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0426. Challenge 5.26
 
 **Level:** Intermediate (6/10)
 
@@ -7244,7 +7244,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0427. Challenge 5.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -7261,7 +7261,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0428. Challenge 5.28
 
 **Level:** Advanced (8/10)
 
@@ -7278,7 +7278,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0429. Challenge 5.29
 
 **Level:** Expert (9/10)
 
@@ -7295,7 +7295,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0430. Challenge 5.30
 
 **Level:** Master (10/10)
 
@@ -7312,7 +7312,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0431. Challenge 5.31
 
 **Level:** Beginner (1/10)
 
@@ -7329,7 +7329,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0432. Challenge 5.32
 
 **Level:** Beginner (2/10)
 
@@ -7346,7 +7346,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0433. Challenge 5.33
 
 **Level:** Easy (3/10)
 
@@ -7363,7 +7363,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0434. Challenge 5.34
 
 **Level:** Easy (4/10)
 
@@ -7380,7 +7380,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0435. Challenge 5.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -7397,7 +7397,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0436. Challenge 5.36
 
 **Level:** Intermediate (6/10)
 
@@ -7414,7 +7414,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0437. Challenge 5.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -7431,7 +7431,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0438. Challenge 5.38
 
 **Level:** Advanced (8/10)
 
@@ -7448,7 +7448,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0439. Challenge 5.39
 
 **Level:** Expert (9/10)
 
@@ -7465,7 +7465,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0440. Challenge 5.40
 
 **Level:** Master (10/10)
 
@@ -7482,7 +7482,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0441. Challenge 5.41
 
 **Level:** Beginner (1/10)
 
@@ -7499,7 +7499,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0442. Challenge 5.42
 
 **Level:** Beginner (2/10)
 
@@ -7516,7 +7516,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0443. Challenge 5.43
 
 **Level:** Easy (3/10)
 
@@ -7533,7 +7533,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0444. Challenge 5.44
 
 **Level:** Easy (4/10)
 
@@ -7550,7 +7550,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0445. Challenge 5.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -7567,7 +7567,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0446. Challenge 5.46
 
 **Level:** Intermediate (6/10)
 
@@ -7584,7 +7584,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0447. Challenge 5.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -7601,7 +7601,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0448. Challenge 5.48
 
 **Level:** Advanced (8/10)
 
@@ -7618,7 +7618,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0449. Challenge 5.49
 
 **Level:** Expert (9/10)
 
@@ -7635,7 +7635,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0450. Challenge 5.50
 
 **Level:** Master (10/10)
 
@@ -7652,7 +7652,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0451. Challenge 5.51
 
 **Level:** Beginner (1/10)
 
@@ -7669,7 +7669,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0452. Challenge 5.52
 
 **Level:** Beginner (2/10)
 
@@ -7686,7 +7686,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0453. Challenge 5.53
 
 **Level:** Easy (3/10)
 
@@ -7703,7 +7703,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0454. Challenge 5.54
 
 **Level:** Easy (4/10)
 
@@ -7720,7 +7720,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0455. Challenge 5.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -7737,7 +7737,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0456. Challenge 5.56
 
 **Level:** Intermediate (6/10)
 
@@ -7754,7 +7754,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0457. Challenge 5.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -7771,7 +7771,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0458. Challenge 5.58
 
 **Level:** Advanced (8/10)
 
@@ -7788,7 +7788,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0459. Challenge 5.59
 
 **Level:** Expert (9/10)
 
@@ -7805,7 +7805,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0460. Challenge 5.60
 
 **Level:** Master (10/10)
 
@@ -7822,7 +7822,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0461. Challenge 5.61
 
 **Level:** Beginner (1/10)
 
@@ -7839,7 +7839,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0462. Challenge 5.62
 
 **Level:** Beginner (2/10)
 
@@ -7856,7 +7856,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0463. Challenge 5.63
 
 **Level:** Easy (3/10)
 
@@ -7873,7 +7873,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0464. Challenge 5.64
 
 **Level:** Easy (4/10)
 
@@ -7890,7 +7890,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0465. Challenge 5.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -7907,7 +7907,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0466. Challenge 5.66
 
 **Level:** Intermediate (6/10)
 
@@ -7924,7 +7924,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0467. Challenge 5.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -7941,7 +7941,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0468. Challenge 5.68
 
 **Level:** Advanced (8/10)
 
@@ -7958,7 +7958,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0469. Challenge 5.69
 
 **Level:** Expert (9/10)
 
@@ -7975,7 +7975,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0470. Challenge 5.70
 
 **Level:** Master (10/10)
 
@@ -7992,7 +7992,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0471. Challenge 5.71
 
 **Level:** Beginner (1/10)
 
@@ -8009,7 +8009,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0472. Challenge 5.72
 
 **Level:** Beginner (2/10)
 
@@ -8026,7 +8026,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0473. Challenge 5.73
 
 **Level:** Easy (3/10)
 
@@ -8043,7 +8043,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0474. Challenge 5.74
 
 **Level:** Easy (4/10)
 
@@ -8060,7 +8060,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0475. Challenge 5.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -8077,7 +8077,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0476. Challenge 5.76
 
 **Level:** Intermediate (6/10)
 
@@ -8094,7 +8094,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0477. Challenge 5.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -8111,7 +8111,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0478. Challenge 5.78
 
 **Level:** Advanced (8/10)
 
@@ -8128,7 +8128,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0479. Challenge 5.79
 
 **Level:** Expert (9/10)
 
@@ -8145,7 +8145,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0480. Challenge 5.80
 
 **Level:** Master (10/10)
 
@@ -8162,7 +8162,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0481. Challenge 5.81
 
 **Level:** Beginner (1/10)
 
@@ -8179,7 +8179,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0482. Challenge 5.82
 
 **Level:** Beginner (2/10)
 
@@ -8196,7 +8196,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0483. Challenge 5.83
 
 **Level:** Easy (3/10)
 
@@ -8213,7 +8213,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0484. Challenge 5.84
 
 **Level:** Easy (4/10)
 
@@ -8230,7 +8230,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0485. Challenge 5.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -8247,7 +8247,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0486. Challenge 5.86
 
 **Level:** Intermediate (6/10)
 
@@ -8264,7 +8264,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0487. Challenge 5.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -8281,7 +8281,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0488. Challenge 5.88
 
 **Level:** Advanced (8/10)
 
@@ -8298,7 +8298,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0489. Challenge 5.89
 
 **Level:** Expert (9/10)
 
@@ -8315,7 +8315,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0490. Challenge 5.90
 
 **Level:** Master (10/10)
 
@@ -8332,7 +8332,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0491. Challenge 5.91
 
 **Level:** Beginner (1/10)
 
@@ -8349,7 +8349,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0492. Challenge 5.92
 
 **Level:** Beginner (2/10)
 
@@ -8366,7 +8366,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0493. Challenge 5.93
 
 **Level:** Easy (3/10)
 
@@ -8383,7 +8383,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0494. Challenge 5.94
 
 **Level:** Easy (4/10)
 
@@ -8400,7 +8400,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0495. Challenge 5.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -8417,7 +8417,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0496. Challenge 5.96
 
 **Level:** Intermediate (6/10)
 
@@ -8434,7 +8434,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0497. Challenge 5.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -8451,7 +8451,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0498. Challenge 5.98
 
 **Level:** Advanced (8/10)
 
@@ -8468,7 +8468,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0499. Challenge 5.99
 
 **Level:** Expert (9/10)
 
@@ -8485,7 +8485,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0500. Challenge 5.100
 
 **Level:** Master (10/10)
 
@@ -8502,7 +8502,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 1.1
+### 0501. Challenge 6.1
 
 **Level:** Beginner (1/10)
 
@@ -8519,7 +8519,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0502. Challenge 6.2
 
 **Level:** Beginner (2/10)
 
@@ -8536,7 +8536,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0503. Challenge 6.3
 
 **Level:** Easy (3/10)
 
@@ -8553,7 +8553,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0504. Challenge 6.4
 
 **Level:** Easy (4/10)
 
@@ -8570,7 +8570,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0505. Challenge 6.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -8587,7 +8587,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0506. Challenge 6.6
 
 **Level:** Intermediate (6/10)
 
@@ -8604,7 +8604,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0507. Challenge 6.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -8621,7 +8621,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0508. Challenge 6.8
 
 **Level:** Advanced (8/10)
 
@@ -8638,7 +8638,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0509. Challenge 6.9
 
 **Level:** Expert (9/10)
 
@@ -8655,7 +8655,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0510. Challenge 6.10
 
 **Level:** Master (10/10)
 
@@ -8672,7 +8672,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0511. Challenge 6.11
 
 **Level:** Beginner (1/10)
 
@@ -8689,7 +8689,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0512. Challenge 6.12
 
 **Level:** Beginner (2/10)
 
@@ -8706,7 +8706,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0513. Challenge 6.13
 
 **Level:** Easy (3/10)
 
@@ -8723,7 +8723,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0514. Challenge 6.14
 
 **Level:** Easy (4/10)
 
@@ -8740,7 +8740,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0515. Challenge 6.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -8757,7 +8757,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0516. Challenge 6.16
 
 **Level:** Intermediate (6/10)
 
@@ -8774,7 +8774,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0517. Challenge 6.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -8791,7 +8791,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0518. Challenge 6.18
 
 **Level:** Advanced (8/10)
 
@@ -8808,7 +8808,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0519. Challenge 6.19
 
 **Level:** Expert (9/10)
 
@@ -8825,7 +8825,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0520. Challenge 6.20
 
 **Level:** Master (10/10)
 
@@ -8842,7 +8842,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0521. Challenge 6.21
 
 **Level:** Beginner (1/10)
 
@@ -8859,7 +8859,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0522. Challenge 6.22
 
 **Level:** Beginner (2/10)
 
@@ -8876,7 +8876,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0523. Challenge 6.23
 
 **Level:** Easy (3/10)
 
@@ -8893,7 +8893,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0524. Challenge 6.24
 
 **Level:** Easy (4/10)
 
@@ -8910,7 +8910,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0525. Challenge 6.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -8927,7 +8927,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0526. Challenge 6.26
 
 **Level:** Intermediate (6/10)
 
@@ -8944,7 +8944,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0527. Challenge 6.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -8961,7 +8961,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0528. Challenge 6.28
 
 **Level:** Advanced (8/10)
 
@@ -8978,7 +8978,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0529. Challenge 6.29
 
 **Level:** Expert (9/10)
 
@@ -8995,7 +8995,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0530. Challenge 6.30
 
 **Level:** Master (10/10)
 
@@ -9012,7 +9012,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0531. Challenge 6.31
 
 **Level:** Beginner (1/10)
 
@@ -9029,7 +9029,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0532. Challenge 6.32
 
 **Level:** Beginner (2/10)
 
@@ -9046,7 +9046,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0533. Challenge 6.33
 
 **Level:** Easy (3/10)
 
@@ -9063,7 +9063,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0534. Challenge 6.34
 
 **Level:** Easy (4/10)
 
@@ -9080,7 +9080,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0535. Challenge 6.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -9097,7 +9097,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0536. Challenge 6.36
 
 **Level:** Intermediate (6/10)
 
@@ -9114,7 +9114,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0537. Challenge 6.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -9131,7 +9131,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0538. Challenge 6.38
 
 **Level:** Advanced (8/10)
 
@@ -9148,7 +9148,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0539. Challenge 6.39
 
 **Level:** Expert (9/10)
 
@@ -9165,7 +9165,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0540. Challenge 6.40
 
 **Level:** Master (10/10)
 
@@ -9182,7 +9182,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0541. Challenge 6.41
 
 **Level:** Beginner (1/10)
 
@@ -9199,7 +9199,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0542. Challenge 6.42
 
 **Level:** Beginner (2/10)
 
@@ -9216,7 +9216,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0543. Challenge 6.43
 
 **Level:** Easy (3/10)
 
@@ -9233,7 +9233,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0544. Challenge 6.44
 
 **Level:** Easy (4/10)
 
@@ -9250,7 +9250,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0545. Challenge 6.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -9267,7 +9267,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0546. Challenge 6.46
 
 **Level:** Intermediate (6/10)
 
@@ -9284,7 +9284,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0547. Challenge 6.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -9301,7 +9301,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0548. Challenge 6.48
 
 **Level:** Advanced (8/10)
 
@@ -9318,7 +9318,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0549. Challenge 6.49
 
 **Level:** Expert (9/10)
 
@@ -9335,7 +9335,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0550. Challenge 6.50
 
 **Level:** Master (10/10)
 
@@ -9352,7 +9352,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0551. Challenge 6.51
 
 **Level:** Beginner (1/10)
 
@@ -9369,7 +9369,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0552. Challenge 6.52
 
 **Level:** Beginner (2/10)
 
@@ -9386,7 +9386,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0553. Challenge 6.53
 
 **Level:** Easy (3/10)
 
@@ -9403,7 +9403,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0554. Challenge 6.54
 
 **Level:** Easy (4/10)
 
@@ -9420,7 +9420,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0555. Challenge 6.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -9437,7 +9437,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0556. Challenge 6.56
 
 **Level:** Intermediate (6/10)
 
@@ -9454,7 +9454,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0557. Challenge 6.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -9471,7 +9471,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0558. Challenge 6.58
 
 **Level:** Advanced (8/10)
 
@@ -9488,7 +9488,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0559. Challenge 6.59
 
 **Level:** Expert (9/10)
 
@@ -9505,7 +9505,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0560. Challenge 6.60
 
 **Level:** Master (10/10)
 
@@ -9522,7 +9522,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0561. Challenge 6.61
 
 **Level:** Beginner (1/10)
 
@@ -9539,7 +9539,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0562. Challenge 6.62
 
 **Level:** Beginner (2/10)
 
@@ -9556,7 +9556,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0563. Challenge 6.63
 
 **Level:** Easy (3/10)
 
@@ -9573,7 +9573,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0564. Challenge 6.64
 
 **Level:** Easy (4/10)
 
@@ -9590,7 +9590,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0565. Challenge 6.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -9607,7 +9607,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0566. Challenge 6.66
 
 **Level:** Intermediate (6/10)
 
@@ -9624,7 +9624,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0567. Challenge 6.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -9641,7 +9641,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0568. Challenge 6.68
 
 **Level:** Advanced (8/10)
 
@@ -9658,7 +9658,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0569. Challenge 6.69
 
 **Level:** Expert (9/10)
 
@@ -9675,7 +9675,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0570. Challenge 6.70
 
 **Level:** Master (10/10)
 
@@ -9692,7 +9692,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0571. Challenge 6.71
 
 **Level:** Beginner (1/10)
 
@@ -9709,7 +9709,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0572. Challenge 6.72
 
 **Level:** Beginner (2/10)
 
@@ -9726,7 +9726,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0573. Challenge 6.73
 
 **Level:** Easy (3/10)
 
@@ -9743,7 +9743,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0574. Challenge 6.74
 
 **Level:** Easy (4/10)
 
@@ -9760,7 +9760,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0575. Challenge 6.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -9777,7 +9777,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0576. Challenge 6.76
 
 **Level:** Intermediate (6/10)
 
@@ -9794,7 +9794,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0577. Challenge 6.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -9811,7 +9811,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0578. Challenge 6.78
 
 **Level:** Advanced (8/10)
 
@@ -9828,7 +9828,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0579. Challenge 6.79
 
 **Level:** Expert (9/10)
 
@@ -9845,7 +9845,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0580. Challenge 6.80
 
 **Level:** Master (10/10)
 
@@ -9862,7 +9862,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0581. Challenge 6.81
 
 **Level:** Beginner (1/10)
 
@@ -9879,7 +9879,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0582. Challenge 6.82
 
 **Level:** Beginner (2/10)
 
@@ -9896,7 +9896,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0583. Challenge 6.83
 
 **Level:** Easy (3/10)
 
@@ -9913,7 +9913,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0584. Challenge 6.84
 
 **Level:** Easy (4/10)
 
@@ -9930,7 +9930,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0585. Challenge 6.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -9947,7 +9947,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0586. Challenge 6.86
 
 **Level:** Intermediate (6/10)
 
@@ -9964,7 +9964,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0587. Challenge 6.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -9981,7 +9981,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0588. Challenge 6.88
 
 **Level:** Advanced (8/10)
 
@@ -9998,7 +9998,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0589. Challenge 6.89
 
 **Level:** Expert (9/10)
 
@@ -10015,7 +10015,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0590. Challenge 6.90
 
 **Level:** Master (10/10)
 
@@ -10032,7 +10032,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0591. Challenge 6.91
 
 **Level:** Beginner (1/10)
 
@@ -10049,7 +10049,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0592. Challenge 6.92
 
 **Level:** Beginner (2/10)
 
@@ -10066,7 +10066,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0593. Challenge 6.93
 
 **Level:** Easy (3/10)
 
@@ -10083,7 +10083,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0594. Challenge 6.94
 
 **Level:** Easy (4/10)
 
@@ -10100,7 +10100,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0595. Challenge 6.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -10117,7 +10117,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0596. Challenge 6.96
 
 **Level:** Intermediate (6/10)
 
@@ -10134,7 +10134,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0597. Challenge 6.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -10151,7 +10151,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0598. Challenge 6.98
 
 **Level:** Advanced (8/10)
 
@@ -10168,7 +10168,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0599. Challenge 6.99
 
 **Level:** Expert (9/10)
 
@@ -10185,7 +10185,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0600. Challenge 6.100
 
 **Level:** Master (10/10)
 
@@ -10202,7 +10202,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 1.1
+### 0601. Challenge 7.1
 
 **Level:** Beginner (1/10)
 
@@ -10219,7 +10219,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 1.2
+### 0602. Challenge 7.2
 
 **Level:** Beginner (2/10)
 
@@ -10236,7 +10236,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 1.3
+### 0603. Challenge 7.3
 
 **Level:** Easy (3/10)
 
@@ -10253,7 +10253,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 1.4
+### 0604. Challenge 7.4
 
 **Level:** Easy (4/10)
 
@@ -10270,7 +10270,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 1.5
+### 0605. Challenge 7.5
 
 **Level:** Pre-intermediate (5/10)
 
@@ -10287,7 +10287,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 1.6
+### 0606. Challenge 7.6
 
 **Level:** Intermediate (6/10)
 
@@ -10304,7 +10304,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 1.7
+### 0607. Challenge 7.7
 
 **Level:** Upper-intermediate (7/10)
 
@@ -10321,7 +10321,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 1.8
+### 0608. Challenge 7.8
 
 **Level:** Advanced (8/10)
 
@@ -10338,7 +10338,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 1.9
+### 0609. Challenge 7.9
 
 **Level:** Expert (9/10)
 
@@ -10355,7 +10355,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 1.10
+### 0610. Challenge 7.10
 
 **Level:** Master (10/10)
 
@@ -10372,7 +10372,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 2.1
+### 0611. Challenge 7.11
 
 **Level:** Beginner (1/10)
 
@@ -10389,7 +10389,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 2.2
+### 0612. Challenge 7.12
 
 **Level:** Beginner (2/10)
 
@@ -10406,7 +10406,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 2.3
+### 0613. Challenge 7.13
 
 **Level:** Easy (3/10)
 
@@ -10423,7 +10423,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 2.4
+### 0614. Challenge 7.14
 
 **Level:** Easy (4/10)
 
@@ -10440,7 +10440,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 2.5
+### 0615. Challenge 7.15
 
 **Level:** Pre-intermediate (5/10)
 
@@ -10457,7 +10457,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 2.6
+### 0616. Challenge 7.16
 
 **Level:** Intermediate (6/10)
 
@@ -10474,7 +10474,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 2.7
+### 0617. Challenge 7.17
 
 **Level:** Upper-intermediate (7/10)
 
@@ -10491,7 +10491,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 2.8
+### 0618. Challenge 7.18
 
 **Level:** Advanced (8/10)
 
@@ -10508,7 +10508,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 2.9
+### 0619. Challenge 7.19
 
 **Level:** Expert (9/10)
 
@@ -10525,7 +10525,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 2.10
+### 0620. Challenge 7.20
 
 **Level:** Master (10/10)
 
@@ -10542,7 +10542,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 3.1
+### 0621. Challenge 7.21
 
 **Level:** Beginner (1/10)
 
@@ -10559,7 +10559,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 3.2
+### 0622. Challenge 7.22
 
 **Level:** Beginner (2/10)
 
@@ -10576,7 +10576,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 3.3
+### 0623. Challenge 7.23
 
 **Level:** Easy (3/10)
 
@@ -10593,7 +10593,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 3.4
+### 0624. Challenge 7.24
 
 **Level:** Easy (4/10)
 
@@ -10610,7 +10610,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 3.5
+### 0625. Challenge 7.25
 
 **Level:** Pre-intermediate (5/10)
 
@@ -10627,7 +10627,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 3.6
+### 0626. Challenge 7.26
 
 **Level:** Intermediate (6/10)
 
@@ -10644,7 +10644,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 3.7
+### 0627. Challenge 7.27
 
 **Level:** Upper-intermediate (7/10)
 
@@ -10661,7 +10661,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 3.8
+### 0628. Challenge 7.28
 
 **Level:** Advanced (8/10)
 
@@ -10678,7 +10678,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 3.9
+### 0629. Challenge 7.29
 
 **Level:** Expert (9/10)
 
@@ -10695,7 +10695,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 3.10
+### 0630. Challenge 7.30
 
 **Level:** Master (10/10)
 
@@ -10712,7 +10712,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 4.1
+### 0631. Challenge 7.31
 
 **Level:** Beginner (1/10)
 
@@ -10729,7 +10729,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 4.2
+### 0632. Challenge 7.32
 
 **Level:** Beginner (2/10)
 
@@ -10746,7 +10746,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 4.3
+### 0633. Challenge 7.33
 
 **Level:** Easy (3/10)
 
@@ -10763,7 +10763,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 4.4
+### 0634. Challenge 7.34
 
 **Level:** Easy (4/10)
 
@@ -10780,7 +10780,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 4.5
+### 0635. Challenge 7.35
 
 **Level:** Pre-intermediate (5/10)
 
@@ -10797,7 +10797,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 4.6
+### 0636. Challenge 7.36
 
 **Level:** Intermediate (6/10)
 
@@ -10814,7 +10814,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 4.7
+### 0637. Challenge 7.37
 
 **Level:** Upper-intermediate (7/10)
 
@@ -10831,7 +10831,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 4.8
+### 0638. Challenge 7.38
 
 **Level:** Advanced (8/10)
 
@@ -10848,7 +10848,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 4.9
+### 0639. Challenge 7.39
 
 **Level:** Expert (9/10)
 
@@ -10865,7 +10865,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 4.10
+### 0640. Challenge 7.40
 
 **Level:** Master (10/10)
 
@@ -10882,7 +10882,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 5.1
+### 0641. Challenge 7.41
 
 **Level:** Beginner (1/10)
 
@@ -10899,7 +10899,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 5.2
+### 0642. Challenge 7.42
 
 **Level:** Beginner (2/10)
 
@@ -10916,7 +10916,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 5.3
+### 0643. Challenge 7.43
 
 **Level:** Easy (3/10)
 
@@ -10933,7 +10933,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 5.4
+### 0644. Challenge 7.44
 
 **Level:** Easy (4/10)
 
@@ -10950,7 +10950,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 5.5
+### 0645. Challenge 7.45
 
 **Level:** Pre-intermediate (5/10)
 
@@ -10967,7 +10967,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 5.6
+### 0646. Challenge 7.46
 
 **Level:** Intermediate (6/10)
 
@@ -10984,7 +10984,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 5.7
+### 0647. Challenge 7.47
 
 **Level:** Upper-intermediate (7/10)
 
@@ -11001,7 +11001,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 5.8
+### 0648. Challenge 7.48
 
 **Level:** Advanced (8/10)
 
@@ -11018,7 +11018,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 5.9
+### 0649. Challenge 7.49
 
 **Level:** Expert (9/10)
 
@@ -11035,7 +11035,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 5.10
+### 0650. Challenge 7.50
 
 **Level:** Master (10/10)
 
@@ -11052,7 +11052,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 6.1
+### 0651. Challenge 7.51
 
 **Level:** Beginner (1/10)
 
@@ -11069,7 +11069,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 6.2
+### 0652. Challenge 7.52
 
 **Level:** Beginner (2/10)
 
@@ -11086,7 +11086,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 6.3
+### 0653. Challenge 7.53
 
 **Level:** Easy (3/10)
 
@@ -11103,7 +11103,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 6.4
+### 0654. Challenge 7.54
 
 **Level:** Easy (4/10)
 
@@ -11120,7 +11120,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 6.5
+### 0655. Challenge 7.55
 
 **Level:** Pre-intermediate (5/10)
 
@@ -11137,7 +11137,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 6.6
+### 0656. Challenge 7.56
 
 **Level:** Intermediate (6/10)
 
@@ -11154,7 +11154,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 6.7
+### 0657. Challenge 7.57
 
 **Level:** Upper-intermediate (7/10)
 
@@ -11171,7 +11171,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 6.8
+### 0658. Challenge 7.58
 
 **Level:** Advanced (8/10)
 
@@ -11188,7 +11188,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 6.9
+### 0659. Challenge 7.59
 
 **Level:** Expert (9/10)
 
@@ -11205,7 +11205,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 6.10
+### 0660. Challenge 7.60
 
 **Level:** Master (10/10)
 
@@ -11222,7 +11222,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 7.1
+### 0661. Challenge 7.61
 
 **Level:** Beginner (1/10)
 
@@ -11239,7 +11239,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 7.2
+### 0662. Challenge 7.62
 
 **Level:** Beginner (2/10)
 
@@ -11256,7 +11256,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 7.3
+### 0663. Challenge 7.63
 
 **Level:** Easy (3/10)
 
@@ -11273,7 +11273,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 7.4
+### 0664. Challenge 7.64
 
 **Level:** Easy (4/10)
 
@@ -11290,7 +11290,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 7.5
+### 0665. Challenge 7.65
 
 **Level:** Pre-intermediate (5/10)
 
@@ -11307,7 +11307,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 7.6
+### 0666. Challenge 7.66
 
 **Level:** Intermediate (6/10)
 
@@ -11324,7 +11324,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 7.7
+### 0667. Challenge 7.67
 
 **Level:** Upper-intermediate (7/10)
 
@@ -11341,7 +11341,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 7.8
+### 0668. Challenge 7.68
 
 **Level:** Advanced (8/10)
 
@@ -11358,7 +11358,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 7.9
+### 0669. Challenge 7.69
 
 **Level:** Expert (9/10)
 
@@ -11375,7 +11375,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 7.10
+### 0670. Challenge 7.70
 
 **Level:** Master (10/10)
 
@@ -11392,7 +11392,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 8.1
+### 0671. Challenge 7.71
 
 **Level:** Beginner (1/10)
 
@@ -11409,7 +11409,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 8.2
+### 0672. Challenge 7.72
 
 **Level:** Beginner (2/10)
 
@@ -11426,7 +11426,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 8.3
+### 0673. Challenge 7.73
 
 **Level:** Easy (3/10)
 
@@ -11443,7 +11443,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 8.4
+### 0674. Challenge 7.74
 
 **Level:** Easy (4/10)
 
@@ -11460,7 +11460,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 8.5
+### 0675. Challenge 7.75
 
 **Level:** Pre-intermediate (5/10)
 
@@ -11477,7 +11477,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 8.6
+### 0676. Challenge 7.76
 
 **Level:** Intermediate (6/10)
 
@@ -11494,7 +11494,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 8.7
+### 0677. Challenge 7.77
 
 **Level:** Upper-intermediate (7/10)
 
@@ -11511,7 +11511,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 8.8
+### 0678. Challenge 7.78
 
 **Level:** Advanced (8/10)
 
@@ -11528,7 +11528,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 8.9
+### 0679. Challenge 7.79
 
 **Level:** Expert (9/10)
 
@@ -11545,7 +11545,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 8.10
+### 0680. Challenge 7.80
 
 **Level:** Master (10/10)
 
@@ -11562,7 +11562,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 9.1
+### 0681. Challenge 7.81
 
 **Level:** Beginner (1/10)
 
@@ -11579,7 +11579,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 9.2
+### 0682. Challenge 7.82
 
 **Level:** Beginner (2/10)
 
@@ -11596,7 +11596,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 9.3
+### 0683. Challenge 7.83
 
 **Level:** Easy (3/10)
 
@@ -11613,7 +11613,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 9.4
+### 0684. Challenge 7.84
 
 **Level:** Easy (4/10)
 
@@ -11630,7 +11630,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 9.5
+### 0685. Challenge 7.85
 
 **Level:** Pre-intermediate (5/10)
 
@@ -11647,7 +11647,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 9.6
+### 0686. Challenge 7.86
 
 **Level:** Intermediate (6/10)
 
@@ -11664,7 +11664,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 9.7
+### 0687. Challenge 7.87
 
 **Level:** Upper-intermediate (7/10)
 
@@ -11681,7 +11681,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 9.8
+### 0688. Challenge 7.88
 
 **Level:** Advanced (8/10)
 
@@ -11698,7 +11698,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 9.9
+### 0689. Challenge 7.89
 
 **Level:** Expert (9/10)
 
@@ -11715,7 +11715,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 9.10
+### 0690. Challenge 7.90
 
 **Level:** Master (10/10)
 
@@ -11732,7 +11732,7 @@
 - **Sawaal (Hinglish):** Kya koi doosra developer aapke solution ko run, review, operate aur safely extend kar sakta hai? Important engineering decisions justify karo.
 - **Accept hone ki conditions (Hinglish):** Reproducible end-to-end artifact; architecture/data-flow explanation; meaningful automated tests; failure handling; security/performance notes; setup documentation; monitoring/maintenance plan; trade-off record.
 
-### 10.1
+### 0691. Challenge 7.91
 
 **Level:** Beginner (1/10)
 
@@ -11749,7 +11749,7 @@
 - **Sawaal (Hinglish):** Kya aap samjha sakte ho ki yahan kya ho raha hai, ek chhota example de sakte ho, aur bata sakte ho program ko kya karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Clear explanation; ek input/output example; main rule simple language mein; framework ya advanced architecture ki zaroorat nahi.
 
-### 10.2
+### 0692. Challenge 7.92
 
 **Level:** Beginner (2/10)
 
@@ -11766,7 +11766,7 @@
 - **Sawaal (Hinglish):** Sabse chhota working example kya hoga, aur uska expected output kya aana chahiye?
 - **Accept hone ki conditions (Hinglish):** Runnable example; expected output; important lines ke comments; ek simple variation.
 
-### 10.3
+### 0693. Challenge 7.93
 
 **Level:** Easy (3/10)
 
@@ -11783,7 +11783,7 @@
 - **Sawaal (Hinglish):** Basic requirement ko working code mein kaise badloge?
 - **Accept hone ki conditions (Hinglish):** Working basic implementation; ek normal example; clear variable/function names; unnecessary abstraction nahi.
 
-### 10.4
+### 0694. Challenge 7.94
 
 **Level:** Easy (4/10)
 
@@ -11800,7 +11800,7 @@
 - **Sawaal (Hinglish):** Solution ko complicated banaye bina kaunsa chhota feature add kar sakte ho?
 - **Accept hone ki conditions (Hinglish):** Purana behavior ab bhi sahi ho; nayi requirement kaam kare; kam-se-kam do example runs; change ka short explanation.
 
-### 10.5
+### 0695. Challenge 7.95
 
 **Level:** Pre-intermediate (5/10)
 
@@ -11817,7 +11817,7 @@
 - **Sawaal (Hinglish):** Kaun-se inputs first version ko tod sakte hain, aur code ko un par kaise respond karna chahiye?
 - **Accept hone ki conditions (Hinglish):** Kam-se-kam teen edge cases define hon; predictable error/fallback behavior; har case ke tests ya repeatable examples.
 
-### 10.6
+### 0696. Challenge 7.96
 
 **Level:** Intermediate (6/10)
 
@@ -11834,7 +11834,7 @@
 - **Sawaal (Hinglish):** Code ko test, reuse aur modify karna aasaan kaise banaoge?
 - **Accept hone ki conditions (Hinglish):** Organized code; normal aur failure cases ke automated tests; tests run karne ke instructions; core logic duplicate na ho.
 
-### 10.7
+### 0697. Challenge 7.97
 
 **Level:** Upper-intermediate (7/10)
 
@@ -11851,7 +11851,7 @@
 - **Sawaal (Hinglish):** Feature ko isolated example ke bajay larger application ke part ke roop mein kaise chalaoge?
 - **Accept hone ki conditions (Hinglish):** Working end-to-end workflow ya realistic prototype; clear data flow; kam-se-kam ek failure-and-recovery test; assumptions documented.
 
-### 10.8
+### 0698. Challenge 7.98
 
 **Level:** Advanced (8/10)
 
@@ -11868,7 +11868,7 @@
 - **Sawaal (Hinglish):** Defect ko prove kaise karoge, root cause fix kaise karoge, aur use dobara aane se kaise rokoge?
 - **Accept hone ki conditions (Hinglish):** Reproducible bug report; root-cause explanation; verified fix; regression test; relevant security/performance consideration.
 
-### 10.9
+### 0699. Challenge 7.99
 
 **Level:** Expert (9/10)
 
@@ -11885,7 +11885,7 @@
 - **Sawaal (Hinglish):** Di hui constraints mein kaunsa design choose karoge, kis alternative ko reject karoge, aur kyun?
 - **Accept hone ki conditions (Hinglish):** Do credible alternatives; clear constraints; reasoned decision; tests, measurements ya prototype ka evidence; known limitations.
 
-### 10.10
+### 0700. Challenge 7.100
 
 **Level:** Master (10/10)
 
