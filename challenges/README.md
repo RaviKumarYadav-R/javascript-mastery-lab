@@ -2,7 +2,7 @@
 
 ## 2,100 scenario-based challenges across 21 tracks
 
-These are implementation assignments, not trivia. Every prompt requires a working solution or concrete technical artifact, tests, failure analysis, trade-off reasoning and production observability.
+These are implementation assignments, not trivia. Every challenge now includes the original English prompt followed by a simple Hinglish explanation. Technical terms such as API, database, function, testing and deployment remain in English so you can learn industry vocabulary while understanding the task. Every prompt requires a working solution or concrete technical artifact, tests, failure analysis, trade-off reasoning and production observability.
 
 ## Completion protocol
 
@@ -19,7 +19,7 @@ These are implementation assignments, not trivia. Every prompt requires a workin
 | 2 | 7 | 700 | [collection-2](./collection-2.md) |
 | 3 | 7 | 700 | [collection-3](./collection-3.md) |
 
-**Verified generated question count: 2100.**
+**Verified challenge count: 2,100. Each challenge is presented in English and Hinglish.**
 
 ## Quality rubric (100 points)
 
