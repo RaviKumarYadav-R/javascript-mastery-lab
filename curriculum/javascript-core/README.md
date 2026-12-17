@@ -1,26 +1,27 @@
-# JavaScript Core Concepts — Independent Lessons
+# JavaScript Core — Standalone Topic Lessons
 
-This track treats each language concept as its own lesson. Arrays, objects and functions are not bundled into one mega-lesson. Each directory has its own explanation, runnable source, tests and exercises.
+This track contains independent lessons. Arrays, objects, functions, strings and numeric precision are separate topics because they have different semantics, failure modes and design choices.
 
-## Lessons
+## Completed lesson folders
 
-| Lesson | Concept | Directory |
+| # | Topic | Folder |
 |---|---|---|
-| 01 | Arrays | [01-arrays](./01-arrays/) |
-| 02 | Objects | [02-objects](./02-objects/) |
-| 03 | Functions | [03-functions](./03-functions/) |
+| 01 | Arrays and array algorithms | [01-arrays](./01-arrays/) |
+| 02 | Objects and property semantics | [02-objects](./02-objects/) |
+| 03 | Functions and invocation | [03-functions](./03-functions/) |
+| 04 | Strings, Unicode and text correctness | [04-strings](./04-strings/) |
+| 05 | Numbers, IEEE 754 and numeric precision | [05-numbers-and-numeric-precision](./05-numbers-and-numeric-precision/) |
 
-## Run a lesson
+## Lesson workflow
 
-Use Node.js 20 or newer. Enter one lesson directory and run:
+Each folder is self-contained: read its README, run its examples, execute its tests, complete the exercises, and record evidence before moving on. A folder existing is not proof that a learner has mastered the topic.
+
+Run a lesson:
 
 ```bash
+cd curriculum/javascript-core/04-strings
 npm test
-node src/index.js
+npm run demo
 ```
 
-Each lesson is intentionally isolated. A learner should be able to study, run and test one concept without importing the code of another lesson.
-
-## Scope rule
-
-A lesson may mention another concept when needed for context, but its implementation and tests must prove the named concept. For example, the Arrays lesson does not become an Objects or Functions lesson merely because arrays can contain objects or be processed by callbacks.
+Replace the folder with the lesson you are studying.

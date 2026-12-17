@@ -1,0 +1,7 @@
+{
+  "name": "@javascript-mastery-lab/strings",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "demo": "node src/index.js" },
+  "engines": { "node": ">=20" }
+}
