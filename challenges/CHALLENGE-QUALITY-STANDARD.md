@@ -1,33 +1,33 @@
-# Challenge Quality and Difficulty Standard
+# Vanilla JavaScript Challenge Standard
 
-## Core principle
+## Scope rules
 
-Difficulty must increase gradually. A beginner must never be expected to produce production architecture, threat models, observability, or performance benchmarks before learning the underlying concept.
+All questions must be solvable using:
+- Standard ECMAScript JavaScript.
+- Standard built-in objects and language features.
+- Browser-native Web APIs when the question is explicitly about browser behavior.
 
-## Ten-step progression
+Never require frameworks, external packages, TypeScript, Node-specific APIs, servers, databases, or cloud infrastructure.
 
-1. **Beginner:** Explain the scenario, identify input/output, and state one simple rule.
-2. **Beginner:** Write a tiny runnable example and predict its output.
-3. **Easy:** Implement a minimal working solution.
-4. **Easy:** Add one small feature.
-5. **Pre-intermediate:** Handle missing, invalid, and boundary inputs.
-6. **Intermediate:** Refactor into sensible functions/modules and add automated tests.
-7. **Upper-intermediate:** Integrate the feature into a realistic workflow and handle a failure.
-8. **Advanced:** Reproduce and fix a realistic defect; add a regression test.
-9. **Expert:** Compare viable designs and justify trade-offs with evidence.
-10. **Master:** Deliver a documented, tested, operable end-to-end solution.
+## Ten difficulty levels
 
-## Standards by level
+1. Beginner: explain a concept in plain language.
+2. Beginner: predict output and explain execution.
+3. Easy: write the smallest runnable example.
+4. Easy: extend with another input or use case.
+5. Pre-intermediate: handle edge and boundary cases.
+6. Intermediate: create reusable functions and clear code.
+7. Upper-intermediate: combine concepts in a practical task.
+8. Advanced: reproduce, debug, and fix a defect.
+9. Expert: compare vanilla JavaScript approaches and trade-offs.
+10. Master: build a standalone mini-project using only JavaScript and browser-native APIs.
 
-- Beginner/Easy: clarity, correct output, small runnable code. No unnecessary frameworks.
-- Pre-intermediate/Intermediate: input handling, readable structure, tests, and debugging.
-- Upper-intermediate/Advanced: integration, failure handling, security/performance when relevant.
-- Expert/Master: architecture, trade-offs, reproducibility, operational concerns, and evidence.
+## Quality checklist
 
-## Review principles
-
-- Acceptance criteria must match the challenge's difficulty.
-- Explain unfamiliar technical terms in Hinglish without translating standard API names.
-- Do not require a full production system for a beginner exercise.
-- A solution must be reproducible at the level appropriate to the task.
-- Increase complexity one meaningful step at a time.
+- Each question names a specific JavaScript concept.
+- Each question is answerable without a framework or third-party library.
+- Acceptance criteria match the difficulty level.
+- English and Hinglish explain the same task.
+- Browser API questions identify the native API being practised.
+- Do not imply that Node.js-specific APIs are part of vanilla browser JavaScript.
+- Master tasks remain small enough to complete as focused learning projects.

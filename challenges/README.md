@@ -1,49 +1,59 @@
-# Real-World Engineering Challenge Bank
+# Vanilla JavaScript Mastery — 2,100 Challenges
 
-## 2,100 challenges — Beginner to Master
+A progressive challenge bank for learning **Vanilla JavaScript only**, from absolute beginner to master level.
 
-The challenge bank is now organized as a progressive learning path. Each scenario has ten steps, starting with understanding and tiny runnable examples and gradually moving toward complete engineering work.
+## Strict scope
 
-Every challenge is available in English and Hinglish. Technical vocabulary (JavaScript, API, database, testing, deployment, etc.) stays in English, while the Hinglish explanation makes the task easier to understand.
+Included:
+- JavaScript language fundamentals, syntax, types, operators, control flow, functions, arrays, objects, collections, and built-in objects.
+- Scope, closures, prototypes, classes, modules, errors, debugging, promises, async/await, and the event loop.
+- Browser-native JavaScript APIs: DOM, events, forms, storage, Fetch, URL, timers, and AbortController.
 
-## The 10-step difficulty ladder
+Excluded:
+- React, Vue, Angular, Next.js, and other frameworks.
+- TypeScript and transpiler-specific features.
+- Node.js APIs, Express, backend development, REST server implementation, databases, SQL, cloud, and DevOps.
+- External npm packages and third-party libraries.
 
-| Step | Level | What you practise |
-|---:|---|---|
-| 1 | Beginner | Understand the scenario, inputs, outputs, and one simple rule |
-| 2 | Beginner | Write and run a tiny JavaScript example |
-| 3 | Easy | Implement the simplest useful version |
-| 4 | Easy | Add one small feature |
-| 5 | Pre-intermediate | Handle missing, invalid, and boundary inputs |
-| 6 | Intermediate | Organize code and write automated tests |
-| 7 | Upper-intermediate | Connect components into a realistic workflow |
-| 8 | Advanced | Debug a realistic defect and add a regression test |
-| 9 | Expert | Compare designs and justify engineering trade-offs |
-| 10 | Master | Build and document a complete solution |
+**Rule:** Solutions must use standard JavaScript and, where browser interaction is needed, native browser APIs. Do not solve a challenge by installing a framework or library.
 
-**Important:** Master-level expectations are not required for beginner challenges. Complete the steps in order. If a step is difficult, repeat it with a smaller example before moving on.
+## Difficulty progression
 
-## Collections
+Every topic has ten progressively harder questions:
+1. Beginner — explain the concept.
+2. Beginner — predict output.
+3. Easy — write a tiny working example.
+4. Easy — extend with more examples.
+5. Pre-intermediate — handle edge cases.
+6. Intermediate — write reusable code.
+7. Upper-intermediate — combine concepts.
+8. Advanced — debug and fix a defect.
+9. Expert — compare vanilla JavaScript approaches.
+10. Master — build a standalone mini-project.
 
-| Collection | Tracks | Challenges | File |
-|---|---:|---:|---|
-| 1 | 7 | 700 | [collection-1](./collection-1.md) |
-| 2 | 7 | 700 | [collection-2](./collection-2.md) |
-| 3 | 7 | 700 | [collection-3](./collection-3.md) |
+## Tracks
 
-**Total: 2,100 challenges.** Each challenge includes its level, English prompt, Hinglish explanation, and acceptance criteria.
+| Collection | Tracks | Challenges |
+|---|---|---:|
+| [Collection 1](./collection-1.md) | JavaScript foundations through Arrays | 700 |
+| [Collection 2](./collection-2.md) | Objects through Scope, closures and hoisting | 700 |
+| [Collection 3](./collection-3.md) | this/prototypes through Browser-native APIs | 700 |
+| **Total** | **21 Vanilla JavaScript tracks** | **2,100** |
 
-## How to solve a challenge
+## How to practise
 
-1. Read the English prompt.
-2. Read the Hinglish explanation if any wording is unclear.
-3. Attempt the task without looking at a solution.
-4. Run your code and inspect the output.
-5. Add tests when the challenge asks for them.
-6. Write down what you learned and commit your work.
+1. Read the English question and Hinglish explanation.
+2. Try to solve it yourself before asking for a solution.
+3. Use browser DevTools Console or a plain HTML file with a `<script>` tag.
+4. Do not use a framework or external package.
+5. Run the code, inspect the output, and explain why it works.
+6. Move to the next difficulty only when you can explain your solution.
 
-Do not rush to Master level. Understanding and implementing the basics correctly is more valuable than copying advanced architecture.
+## Recommended setup
 
-## Completion rule
+- A modern browser (Chrome, Firefox, or Edge).
+- Browser DevTools Console.
+- A code editor such as VS Code.
+- For DOM and browser API challenges, create a plain `index.html` and `script.js`.
 
-A challenge is complete when its own acceptance criteria are met. Beginner tasks require a small explanation or runnable example; advanced tasks require stronger evidence. The same production checklist is **not** imposed on every level.
+No build tool is required for the core challenge bank.
