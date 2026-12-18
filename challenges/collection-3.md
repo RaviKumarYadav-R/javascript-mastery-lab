@@ -8,7 +8,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Explain the idea of **literal and constructor syntax** in your own words. Identify what problem it solves and give one everyday example. Can you explain **literal and constructor syntax** simply, without using a framework or a library?
 
@@ -26,7 +26,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Predict the result of a short JavaScript example that uses **literal and constructor syntax**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -44,7 +44,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **literal and constructor syntax**. Keep it focused on one behavior. Can you demonstrate **literal and constructor syntax** with a short working snippet?
 
@@ -62,7 +62,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Extend your example of **literal and constructor syntax** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -80,7 +80,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Test **literal and constructor syntax** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -98,7 +98,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Turn your example of **literal and constructor syntax** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -116,7 +116,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Combine **literal and constructor syntax** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -134,7 +134,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Inspect or create a deliberately faulty example involving **literal and constructor syntax**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -152,7 +152,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Compare two vanilla JavaScript approaches to **literal and constructor syntax**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -170,7 +170,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** literal and constructor syntax
+**Topic:** selecting DOM elements
 
 **Question:** Build a small standalone project centered on **literal and constructor syntax** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -188,7 +188,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Explain the idea of **character classes** in your own words. Identify what problem it solves and give one everyday example. Can you explain **character classes** simply, without using a framework or a library?
 
@@ -206,7 +206,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Predict the result of a short JavaScript example that uses **character classes**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -224,7 +224,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **character classes**. Keep it focused on one behavior. Can you demonstrate **character classes** with a short working snippet?
 
@@ -242,7 +242,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Extend your example of **character classes** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -260,7 +260,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Test **character classes** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -278,7 +278,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Turn your example of **character classes** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -296,7 +296,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Combine **character classes** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -314,7 +314,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Inspect or create a deliberately faulty example involving **character classes**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -332,7 +332,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Compare two vanilla JavaScript approaches to **character classes**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -350,7 +350,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** character classes
+**Topic:** changing text, classes, and styles
 
 **Question:** Build a small standalone project centered on **character classes** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -368,7 +368,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Explain the idea of **quantifiers** in your own words. Identify what problem it solves and give one everyday example. Can you explain **quantifiers** simply, without using a framework or a library?
 
@@ -386,7 +386,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Predict the result of a short JavaScript example that uses **quantifiers**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -404,7 +404,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **quantifiers**. Keep it focused on one behavior. Can you demonstrate **quantifiers** with a short working snippet?
 
@@ -422,7 +422,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Extend your example of **quantifiers** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -440,7 +440,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Test **quantifiers** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -458,7 +458,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Turn your example of **quantifiers** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -476,7 +476,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Combine **quantifiers** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -494,7 +494,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Inspect or create a deliberately faulty example involving **quantifiers**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -512,7 +512,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Compare two vanilla JavaScript approaches to **quantifiers**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -530,7 +530,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** quantifiers
+**Topic:** creating, inserting, and removing elements
 
 **Question:** Build a small standalone project centered on **quantifiers** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -548,7 +548,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Explain the idea of **anchors and boundaries** in your own words. Identify what problem it solves and give one everyday example. Can you explain **anchors and boundaries** simply, without using a framework or a library?
 
@@ -566,7 +566,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Predict the result of a short JavaScript example that uses **anchors and boundaries**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -584,7 +584,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **anchors and boundaries**. Keep it focused on one behavior. Can you demonstrate **anchors and boundaries** with a short working snippet?
 
@@ -602,7 +602,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Extend your example of **anchors and boundaries** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -620,7 +620,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Test **anchors and boundaries** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -638,7 +638,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Turn your example of **anchors and boundaries** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -656,7 +656,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Combine **anchors and boundaries** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -674,7 +674,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Inspect or create a deliberately faulty example involving **anchors and boundaries**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -692,7 +692,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Compare two vanilla JavaScript approaches to **anchors and boundaries**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -710,7 +710,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** anchors and boundaries
+**Topic:** event listeners and event objects
 
 **Question:** Build a small standalone project centered on **anchors and boundaries** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -728,7 +728,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Explain the idea of **groups and captures** in your own words. Identify what problem it solves and give one everyday example. Can you explain **groups and captures** simply, without using a framework or a library?
 
@@ -746,7 +746,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Predict the result of a short JavaScript example that uses **groups and captures**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -764,7 +764,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **groups and captures**. Keep it focused on one behavior. Can you demonstrate **groups and captures** with a short working snippet?
 
@@ -782,7 +782,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Extend your example of **groups and captures** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -800,7 +800,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Test **groups and captures** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -818,7 +818,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Turn your example of **groups and captures** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -836,7 +836,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Combine **groups and captures** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -854,7 +854,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Inspect or create a deliberately faulty example involving **groups and captures**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -872,7 +872,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Compare two vanilla JavaScript approaches to **groups and captures**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -890,7 +890,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** groups and captures
+**Topic:** event bubbling and event delegation
 
 **Question:** Build a small standalone project centered on **groups and captures** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -908,7 +908,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Explain the idea of **alternation** in your own words. Identify what problem it solves and give one everyday example. Can you explain **alternation** simply, without using a framework or a library?
 
@@ -926,7 +926,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Predict the result of a short JavaScript example that uses **alternation**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -944,7 +944,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **alternation**. Keep it focused on one behavior. Can you demonstrate **alternation** with a short working snippet?
 
@@ -962,7 +962,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Extend your example of **alternation** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -980,7 +980,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Test **alternation** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -998,7 +998,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Turn your example of **alternation** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -1016,7 +1016,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Combine **alternation** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -1034,7 +1034,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Inspect or create a deliberately faulty example involving **alternation**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -1052,7 +1052,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Compare two vanilla JavaScript approaches to **alternation**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -1070,7 +1070,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** alternation
+**Topic:** reading and validating form input
 
 **Question:** Build a small standalone project centered on **alternation** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -1088,7 +1088,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Explain the idea of **replace with regex** in your own words. Identify what problem it solves and give one everyday example. Can you explain **replace with regex** simply, without using a framework or a library?
 
@@ -1106,7 +1106,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Predict the result of a short JavaScript example that uses **replace with regex**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -1124,7 +1124,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **replace with regex**. Keep it focused on one behavior. Can you demonstrate **replace with regex** with a short working snippet?
 
@@ -1142,7 +1142,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Extend your example of **replace with regex** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -1160,7 +1160,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Test **replace with regex** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -1178,7 +1178,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Turn your example of **replace with regex** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -1196,7 +1196,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Combine **replace with regex** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -1214,7 +1214,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Inspect or create a deliberately faulty example involving **replace with regex**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -1232,7 +1232,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Compare two vanilla JavaScript approaches to **replace with regex**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -1250,7 +1250,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** replace with regex
+**Topic:** localStorage and sessionStorage
 
 **Question:** Build a small standalone project centered on **replace with regex** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -1268,7 +1268,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Explain the idea of **match and matchAll** in your own words. Identify what problem it solves and give one everyday example. Can you explain **match and matchAll** simply, without using a framework or a library?
 
@@ -1286,7 +1286,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Predict the result of a short JavaScript example that uses **match and matchAll**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -1304,7 +1304,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **match and matchAll**. Keep it focused on one behavior. Can you demonstrate **match and matchAll** with a short working snippet?
 
@@ -1322,7 +1322,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Extend your example of **match and matchAll** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -1340,7 +1340,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Test **match and matchAll** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -1358,7 +1358,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Turn your example of **match and matchAll** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -1376,7 +1376,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Combine **match and matchAll** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -1394,7 +1394,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Inspect or create a deliberately faulty example involving **match and matchAll**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -1412,7 +1412,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Compare two vanilla JavaScript approaches to **match and matchAll**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -1430,7 +1430,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** match and matchAll
+**Topic:** Fetch API and JSON responses
 
 **Question:** Build a small standalone project centered on **match and matchAll** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -1448,7 +1448,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Explain the idea of **flags and global state** in your own words. Identify what problem it solves and give one everyday example. Can you explain **flags and global state** simply, without using a framework or a library?
 
@@ -1466,7 +1466,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Predict the result of a short JavaScript example that uses **flags and global state**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -1484,7 +1484,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **flags and global state**. Keep it focused on one behavior. Can you demonstrate **flags and global state** with a short working snippet?
 
@@ -1502,7 +1502,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Extend your example of **flags and global state** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -1520,7 +1520,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Test **flags and global state** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -1538,7 +1538,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Turn your example of **flags and global state** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -1556,7 +1556,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Combine **flags and global state** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -1574,7 +1574,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Inspect or create a deliberately faulty example involving **flags and global state**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -1592,7 +1592,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Compare two vanilla JavaScript approaches to **flags and global state**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -1610,7 +1610,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** flags and global state
+**Topic:** URL and URLSearchParams
 
 **Question:** Build a small standalone project centered on **flags and global state** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -1628,7 +1628,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Explain the idea of **validating practical text formats** in your own words. Identify what problem it solves and give one everyday example. Can you explain **validating practical text formats** simply, without using a framework or a library?
 
@@ -1646,7 +1646,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Predict the result of a short JavaScript example that uses **validating practical text formats**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -1664,7 +1664,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **validating practical text formats**. Keep it focused on one behavior. Can you demonstrate **validating practical text formats** with a short working snippet?
 
@@ -1682,7 +1682,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Extend your example of **validating practical text formats** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -1700,7 +1700,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Test **validating practical text formats** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -1718,7 +1718,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Turn your example of **validating practical text formats** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -1736,7 +1736,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Combine **validating practical text formats** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -1754,7 +1754,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Inspect or create a deliberately faulty example involving **validating practical text formats**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -1772,7 +1772,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Compare two vanilla JavaScript approaches to **validating practical text formats**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -1790,7 +1790,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** validating practical text formats
+**Topic:** AbortController and a browser-only mini application
 
 **Question:** Build a small standalone project centered on **validating practical text formats** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -1810,7 +1810,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Explain the idea of **global and local scope** in your own words. Identify what problem it solves and give one everyday example. Can you explain **global and local scope** simply, without using a framework or a library?
 
@@ -1828,7 +1828,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **global and local scope**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -1846,7 +1846,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **global and local scope**. Keep it focused on one behavior. Can you demonstrate **global and local scope** with a short working snippet?
 
@@ -1864,7 +1864,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Extend your example of **global and local scope** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -1882,7 +1882,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Test **global and local scope** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -1900,7 +1900,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Turn your example of **global and local scope** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -1918,7 +1918,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Combine **global and local scope** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -1936,7 +1936,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **global and local scope**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -1954,7 +1954,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **global and local scope**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -1972,7 +1972,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** global and local scope
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **global and local scope** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -1990,7 +1990,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Explain the idea of **block scope** in your own words. Identify what problem it solves and give one everyday example. Can you explain **block scope** simply, without using a framework or a library?
 
@@ -2008,7 +2008,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **block scope**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -2026,7 +2026,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **block scope**. Keep it focused on one behavior. Can you demonstrate **block scope** with a short working snippet?
 
@@ -2044,7 +2044,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Extend your example of **block scope** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -2062,7 +2062,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Test **block scope** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -2080,7 +2080,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Turn your example of **block scope** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -2098,7 +2098,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Combine **block scope** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -2116,7 +2116,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **block scope**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -2134,7 +2134,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **block scope**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -2152,7 +2152,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** block scope
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **block scope** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -2170,7 +2170,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Explain the idea of **function scope** in your own words. Identify what problem it solves and give one everyday example. Can you explain **function scope** simply, without using a framework or a library?
 
@@ -2188,7 +2188,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **function scope**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -2206,7 +2206,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **function scope**. Keep it focused on one behavior. Can you demonstrate **function scope** with a short working snippet?
 
@@ -2224,7 +2224,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Extend your example of **function scope** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -2242,7 +2242,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Test **function scope** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -2260,7 +2260,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Turn your example of **function scope** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -2278,7 +2278,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Combine **function scope** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -2296,7 +2296,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **function scope**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -2314,7 +2314,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **function scope**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -2332,7 +2332,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** function scope
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **function scope** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -2350,7 +2350,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Explain the idea of **lexical scope** in your own words. Identify what problem it solves and give one everyday example. Can you explain **lexical scope** simply, without using a framework or a library?
 
@@ -2368,7 +2368,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **lexical scope**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -2386,7 +2386,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **lexical scope**. Keep it focused on one behavior. Can you demonstrate **lexical scope** with a short working snippet?
 
@@ -2404,7 +2404,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Extend your example of **lexical scope** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -2422,7 +2422,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Test **lexical scope** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -2440,7 +2440,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Turn your example of **lexical scope** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -2458,7 +2458,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Combine **lexical scope** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -2476,7 +2476,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **lexical scope**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -2494,7 +2494,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **lexical scope**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -2512,7 +2512,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** lexical scope
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **lexical scope** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -2530,7 +2530,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Explain the idea of **hoisting with var** in your own words. Identify what problem it solves and give one everyday example. Can you explain **hoisting with var** simply, without using a framework or a library?
 
@@ -2548,7 +2548,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **hoisting with var**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -2566,7 +2566,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **hoisting with var**. Keep it focused on one behavior. Can you demonstrate **hoisting with var** with a short working snippet?
 
@@ -2584,7 +2584,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Extend your example of **hoisting with var** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -2602,7 +2602,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Test **hoisting with var** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -2620,7 +2620,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Turn your example of **hoisting with var** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -2638,7 +2638,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Combine **hoisting with var** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -2656,7 +2656,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **hoisting with var**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -2674,7 +2674,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **hoisting with var**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -2692,7 +2692,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** hoisting with var
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **hoisting with var** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -2710,7 +2710,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Explain the idea of **temporal dead zone** in your own words. Identify what problem it solves and give one everyday example. Can you explain **temporal dead zone** simply, without using a framework or a library?
 
@@ -2728,7 +2728,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **temporal dead zone**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -2746,7 +2746,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **temporal dead zone**. Keep it focused on one behavior. Can you demonstrate **temporal dead zone** with a short working snippet?
 
@@ -2764,7 +2764,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Extend your example of **temporal dead zone** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -2782,7 +2782,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Test **temporal dead zone** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -2800,7 +2800,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Turn your example of **temporal dead zone** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -2818,7 +2818,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Combine **temporal dead zone** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -2836,7 +2836,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **temporal dead zone**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -2854,7 +2854,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **temporal dead zone**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -2872,7 +2872,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** temporal dead zone
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **temporal dead zone** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -2890,7 +2890,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Explain the idea of **closures** in your own words. Identify what problem it solves and give one everyday example. Can you explain **closures** simply, without using a framework or a library?
 
@@ -2908,7 +2908,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **closures**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -2926,7 +2926,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **closures**. Keep it focused on one behavior. Can you demonstrate **closures** with a short working snippet?
 
@@ -2944,7 +2944,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Extend your example of **closures** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -2962,7 +2962,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Test **closures** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -2980,7 +2980,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Turn your example of **closures** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -2998,7 +2998,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Combine **closures** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -3016,7 +3016,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **closures**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -3034,7 +3034,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **closures**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -3052,7 +3052,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** closures
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **closures** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -3070,7 +3070,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Explain the idea of **private state with closures** in your own words. Identify what problem it solves and give one everyday example. Can you explain **private state with closures** simply, without using a framework or a library?
 
@@ -3088,7 +3088,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **private state with closures**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -3106,7 +3106,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **private state with closures**. Keep it focused on one behavior. Can you demonstrate **private state with closures** with a short working snippet?
 
@@ -3124,7 +3124,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Extend your example of **private state with closures** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -3142,7 +3142,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Test **private state with closures** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -3160,7 +3160,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Turn your example of **private state with closures** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -3178,7 +3178,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Combine **private state with closures** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -3196,7 +3196,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **private state with closures**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -3214,7 +3214,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **private state with closures**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -3232,7 +3232,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** private state with closures
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **private state with closures** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -3250,7 +3250,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Explain the idea of **factory functions** in your own words. Identify what problem it solves and give one everyday example. Can you explain **factory functions** simply, without using a framework or a library?
 
@@ -3268,7 +3268,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **factory functions**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -3286,7 +3286,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **factory functions**. Keep it focused on one behavior. Can you demonstrate **factory functions** with a short working snippet?
 
@@ -3304,7 +3304,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Extend your example of **factory functions** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -3322,7 +3322,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Test **factory functions** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -3340,7 +3340,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Turn your example of **factory functions** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -3358,7 +3358,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Combine **factory functions** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -3376,7 +3376,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **factory functions**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -3394,7 +3394,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **factory functions**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -3412,7 +3412,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** factory functions
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **factory functions** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -3430,7 +3430,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Explain the idea of **classic closure bugs in loops** in your own words. Identify what problem it solves and give one everyday example. Can you explain **classic closure bugs in loops** simply, without using a framework or a library?
 
@@ -3448,7 +3448,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **classic closure bugs in loops**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -3466,7 +3466,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **classic closure bugs in loops**. Keep it focused on one behavior. Can you demonstrate **classic closure bugs in loops** with a short working snippet?
 
@@ -3484,7 +3484,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Extend your example of **classic closure bugs in loops** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -3502,7 +3502,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Test **classic closure bugs in loops** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -3520,7 +3520,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Turn your example of **classic closure bugs in loops** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -3538,7 +3538,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Combine **classic closure bugs in loops** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -3556,7 +3556,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **classic closure bugs in loops**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -3574,7 +3574,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **classic closure bugs in loops**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -3592,7 +3592,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** classic closure bugs in loops
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **classic closure bugs in loops** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -3612,7 +3612,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Explain the idea of **this in regular functions** in your own words. Identify what problem it solves and give one everyday example. Can you explain **this in regular functions** simply, without using a framework or a library?
 
@@ -3630,7 +3630,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **this in regular functions**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -3648,7 +3648,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **this in regular functions**. Keep it focused on one behavior. Can you demonstrate **this in regular functions** with a short working snippet?
 
@@ -3666,7 +3666,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Extend your example of **this in regular functions** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -3684,7 +3684,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Test **this in regular functions** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -3702,7 +3702,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Turn your example of **this in regular functions** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -3720,7 +3720,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Combine **this in regular functions** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -3738,7 +3738,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **this in regular functions**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -3756,7 +3756,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **this in regular functions**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -3774,7 +3774,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** this in regular functions
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **this in regular functions** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -3792,7 +3792,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Explain the idea of **this in arrow functions** in your own words. Identify what problem it solves and give one everyday example. Can you explain **this in arrow functions** simply, without using a framework or a library?
 
@@ -3810,7 +3810,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **this in arrow functions**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -3828,7 +3828,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **this in arrow functions**. Keep it focused on one behavior. Can you demonstrate **this in arrow functions** with a short working snippet?
 
@@ -3846,7 +3846,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Extend your example of **this in arrow functions** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -3864,7 +3864,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Test **this in arrow functions** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -3882,7 +3882,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Turn your example of **this in arrow functions** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -3900,7 +3900,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Combine **this in arrow functions** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -3918,7 +3918,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **this in arrow functions**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -3936,7 +3936,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **this in arrow functions**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -3954,7 +3954,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** this in arrow functions
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **this in arrow functions** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -3972,7 +3972,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Explain the idea of **call apply and bind** in your own words. Identify what problem it solves and give one everyday example. Can you explain **call apply and bind** simply, without using a framework or a library?
 
@@ -3990,7 +3990,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **call apply and bind**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -4008,7 +4008,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **call apply and bind**. Keep it focused on one behavior. Can you demonstrate **call apply and bind** with a short working snippet?
 
@@ -4026,7 +4026,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Extend your example of **call apply and bind** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -4044,7 +4044,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Test **call apply and bind** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -4062,7 +4062,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Turn your example of **call apply and bind** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -4080,7 +4080,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Combine **call apply and bind** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -4098,7 +4098,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **call apply and bind**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -4116,7 +4116,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **call apply and bind**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -4134,7 +4134,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** call apply and bind
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **call apply and bind** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -4152,7 +4152,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Explain the idea of **prototype chain** in your own words. Identify what problem it solves and give one everyday example. Can you explain **prototype chain** simply, without using a framework or a library?
 
@@ -4170,7 +4170,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **prototype chain**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -4188,7 +4188,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **prototype chain**. Keep it focused on one behavior. Can you demonstrate **prototype chain** with a short working snippet?
 
@@ -4206,7 +4206,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Extend your example of **prototype chain** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -4224,7 +4224,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Test **prototype chain** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -4242,7 +4242,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Turn your example of **prototype chain** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -4260,7 +4260,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Combine **prototype chain** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -4278,7 +4278,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **prototype chain**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -4296,7 +4296,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **prototype chain**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -4314,7 +4314,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** prototype chain
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **prototype chain** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -4332,7 +4332,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Explain the idea of **Object.create** in your own words. Identify what problem it solves and give one everyday example. Can you explain **Object.create** simply, without using a framework or a library?
 
@@ -4350,7 +4350,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **Object.create**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -4368,7 +4368,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **Object.create**. Keep it focused on one behavior. Can you demonstrate **Object.create** with a short working snippet?
 
@@ -4386,7 +4386,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Extend your example of **Object.create** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -4404,7 +4404,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Test **Object.create** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -4422,7 +4422,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Turn your example of **Object.create** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -4440,7 +4440,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Combine **Object.create** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -4458,7 +4458,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **Object.create**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -4476,7 +4476,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **Object.create**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -4494,7 +4494,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** Object.create
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **Object.create** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -4512,7 +4512,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Explain the idea of **constructor functions** in your own words. Identify what problem it solves and give one everyday example. Can you explain **constructor functions** simply, without using a framework or a library?
 
@@ -4530,7 +4530,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **constructor functions**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -4548,7 +4548,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **constructor functions**. Keep it focused on one behavior. Can you demonstrate **constructor functions** with a short working snippet?
 
@@ -4566,7 +4566,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Extend your example of **constructor functions** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -4584,7 +4584,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Test **constructor functions** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -4602,7 +4602,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Turn your example of **constructor functions** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -4620,7 +4620,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Combine **constructor functions** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -4638,7 +4638,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **constructor functions**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -4656,7 +4656,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **constructor functions**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -4674,7 +4674,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** constructor functions
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **constructor functions** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -4692,7 +4692,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Explain the idea of **class syntax** in your own words. Identify what problem it solves and give one everyday example. Can you explain **class syntax** simply, without using a framework or a library?
 
@@ -4710,7 +4710,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **class syntax**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -4728,7 +4728,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **class syntax**. Keep it focused on one behavior. Can you demonstrate **class syntax** with a short working snippet?
 
@@ -4746,7 +4746,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Extend your example of **class syntax** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -4764,7 +4764,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Test **class syntax** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -4782,7 +4782,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Turn your example of **class syntax** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -4800,7 +4800,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Combine **class syntax** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -4818,7 +4818,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **class syntax**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -4836,7 +4836,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **class syntax**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -4854,7 +4854,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** class syntax
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **class syntax** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -4872,7 +4872,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Explain the idea of **inheritance with extends** in your own words. Identify what problem it solves and give one everyday example. Can you explain **inheritance with extends** simply, without using a framework or a library?
 
@@ -4890,7 +4890,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **inheritance with extends**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -4908,7 +4908,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **inheritance with extends**. Keep it focused on one behavior. Can you demonstrate **inheritance with extends** with a short working snippet?
 
@@ -4926,7 +4926,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Extend your example of **inheritance with extends** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -4944,7 +4944,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Test **inheritance with extends** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -4962,7 +4962,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Turn your example of **inheritance with extends** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -4980,7 +4980,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Combine **inheritance with extends** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -4998,7 +4998,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **inheritance with extends**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -5016,7 +5016,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **inheritance with extends**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -5034,7 +5034,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** inheritance with extends
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **inheritance with extends** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -5052,7 +5052,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Explain the idea of **getters and setters** in your own words. Identify what problem it solves and give one everyday example. Can you explain **getters and setters** simply, without using a framework or a library?
 
@@ -5070,7 +5070,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **getters and setters**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -5088,7 +5088,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **getters and setters**. Keep it focused on one behavior. Can you demonstrate **getters and setters** with a short working snippet?
 
@@ -5106,7 +5106,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Extend your example of **getters and setters** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -5124,7 +5124,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Test **getters and setters** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -5142,7 +5142,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Turn your example of **getters and setters** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -5160,7 +5160,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Combine **getters and setters** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -5178,7 +5178,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **getters and setters**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -5196,7 +5196,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **getters and setters**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -5214,7 +5214,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** getters and setters
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **getters and setters** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -5232,7 +5232,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Explain the idea of **encapsulation and composition** in your own words. Identify what problem it solves and give one everyday example. Can you explain **encapsulation and composition** simply, without using a framework or a library?
 
@@ -5250,7 +5250,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **encapsulation and composition**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -5268,7 +5268,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **encapsulation and composition**. Keep it focused on one behavior. Can you demonstrate **encapsulation and composition** with a short working snippet?
 
@@ -5286,7 +5286,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Extend your example of **encapsulation and composition** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -5304,7 +5304,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Test **encapsulation and composition** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -5322,7 +5322,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Turn your example of **encapsulation and composition** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -5340,7 +5340,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Combine **encapsulation and composition** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -5358,7 +5358,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **encapsulation and composition**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -5376,7 +5376,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **encapsulation and composition**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -5394,7 +5394,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** encapsulation and composition
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **encapsulation and composition** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -5414,7 +5414,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Explain the idea of **reading error messages** in your own words. Identify what problem it solves and give one everyday example. Can you explain **reading error messages** simply, without using a framework or a library?
 
@@ -5432,7 +5432,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **reading error messages**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -5450,7 +5450,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **reading error messages**. Keep it focused on one behavior. Can you demonstrate **reading error messages** with a short working snippet?
 
@@ -5468,7 +5468,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Extend your example of **reading error messages** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -5486,7 +5486,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Test **reading error messages** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -5504,7 +5504,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Turn your example of **reading error messages** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -5522,7 +5522,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Combine **reading error messages** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -5540,7 +5540,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **reading error messages**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -5558,7 +5558,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **reading error messages**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -5576,7 +5576,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** reading error messages
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **reading error messages** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -5594,7 +5594,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Explain the idea of **try catch** in your own words. Identify what problem it solves and give one everyday example. Can you explain **try catch** simply, without using a framework or a library?
 
@@ -5612,7 +5612,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **try catch**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -5630,7 +5630,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **try catch**. Keep it focused on one behavior. Can you demonstrate **try catch** with a short working snippet?
 
@@ -5648,7 +5648,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Extend your example of **try catch** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -5666,7 +5666,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Test **try catch** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -5684,7 +5684,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Turn your example of **try catch** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -5702,7 +5702,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Combine **try catch** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -5720,7 +5720,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **try catch**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -5738,7 +5738,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **try catch**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -5756,7 +5756,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** try catch
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **try catch** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -5774,7 +5774,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Explain the idea of **finally** in your own words. Identify what problem it solves and give one everyday example. Can you explain **finally** simply, without using a framework or a library?
 
@@ -5792,7 +5792,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **finally**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -5810,7 +5810,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **finally**. Keep it focused on one behavior. Can you demonstrate **finally** with a short working snippet?
 
@@ -5828,7 +5828,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Extend your example of **finally** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -5846,7 +5846,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Test **finally** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -5864,7 +5864,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Turn your example of **finally** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -5882,7 +5882,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Combine **finally** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -5900,7 +5900,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **finally**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -5918,7 +5918,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **finally**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -5936,7 +5936,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** finally
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **finally** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -5954,7 +5954,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Explain the idea of **throwing errors** in your own words. Identify what problem it solves and give one everyday example. Can you explain **throwing errors** simply, without using a framework or a library?
 
@@ -5972,7 +5972,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **throwing errors**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -5990,7 +5990,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **throwing errors**. Keep it focused on one behavior. Can you demonstrate **throwing errors** with a short working snippet?
 
@@ -6008,7 +6008,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Extend your example of **throwing errors** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -6026,7 +6026,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Test **throwing errors** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -6044,7 +6044,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Turn your example of **throwing errors** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -6062,7 +6062,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Combine **throwing errors** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -6080,7 +6080,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **throwing errors**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -6098,7 +6098,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **throwing errors**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -6116,7 +6116,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** throwing errors
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **throwing errors** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -6134,7 +6134,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Explain the idea of **custom Error subclasses** in your own words. Identify what problem it solves and give one everyday example. Can you explain **custom Error subclasses** simply, without using a framework or a library?
 
@@ -6152,7 +6152,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **custom Error subclasses**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -6170,7 +6170,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **custom Error subclasses**. Keep it focused on one behavior. Can you demonstrate **custom Error subclasses** with a short working snippet?
 
@@ -6188,7 +6188,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Extend your example of **custom Error subclasses** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -6206,7 +6206,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Test **custom Error subclasses** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -6224,7 +6224,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Turn your example of **custom Error subclasses** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -6242,7 +6242,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Combine **custom Error subclasses** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -6260,7 +6260,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **custom Error subclasses**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -6278,7 +6278,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **custom Error subclasses**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -6296,7 +6296,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** custom Error subclasses
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **custom Error subclasses** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -6314,7 +6314,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Explain the idea of **defensive checks** in your own words. Identify what problem it solves and give one everyday example. Can you explain **defensive checks** simply, without using a framework or a library?
 
@@ -6332,7 +6332,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **defensive checks**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -6350,7 +6350,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **defensive checks**. Keep it focused on one behavior. Can you demonstrate **defensive checks** with a short working snippet?
 
@@ -6368,7 +6368,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Extend your example of **defensive checks** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -6386,7 +6386,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Test **defensive checks** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -6404,7 +6404,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Turn your example of **defensive checks** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -6422,7 +6422,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Combine **defensive checks** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -6440,7 +6440,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **defensive checks**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -6458,7 +6458,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **defensive checks**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -6476,7 +6476,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** defensive checks
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **defensive checks** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -6494,7 +6494,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Explain the idea of **debugger statement** in your own words. Identify what problem it solves and give one everyday example. Can you explain **debugger statement** simply, without using a framework or a library?
 
@@ -6512,7 +6512,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **debugger statement**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -6530,7 +6530,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **debugger statement**. Keep it focused on one behavior. Can you demonstrate **debugger statement** with a short working snippet?
 
@@ -6548,7 +6548,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Extend your example of **debugger statement** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -6566,7 +6566,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Test **debugger statement** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -6584,7 +6584,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Turn your example of **debugger statement** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -6602,7 +6602,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Combine **debugger statement** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -6620,7 +6620,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **debugger statement**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -6638,7 +6638,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **debugger statement**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -6656,7 +6656,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** debugger statement
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **debugger statement** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -6674,7 +6674,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Explain the idea of **console debugging methods** in your own words. Identify what problem it solves and give one everyday example. Can you explain **console debugging methods** simply, without using a framework or a library?
 
@@ -6692,7 +6692,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **console debugging methods**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -6710,7 +6710,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **console debugging methods**. Keep it focused on one behavior. Can you demonstrate **console debugging methods** with a short working snippet?
 
@@ -6728,7 +6728,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Extend your example of **console debugging methods** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -6746,7 +6746,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Test **console debugging methods** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -6764,7 +6764,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Turn your example of **console debugging methods** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -6782,7 +6782,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Combine **console debugging methods** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -6800,7 +6800,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **console debugging methods**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -6818,7 +6818,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **console debugging methods**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -6836,7 +6836,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** console debugging methods
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **console debugging methods** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -6854,7 +6854,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Explain the idea of **stack traces** in your own words. Identify what problem it solves and give one everyday example. Can you explain **stack traces** simply, without using a framework or a library?
 
@@ -6872,7 +6872,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **stack traces**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -6890,7 +6890,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **stack traces**. Keep it focused on one behavior. Can you demonstrate **stack traces** with a short working snippet?
 
@@ -6908,7 +6908,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Extend your example of **stack traces** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -6926,7 +6926,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Test **stack traces** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -6944,7 +6944,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Turn your example of **stack traces** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -6962,7 +6962,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Combine **stack traces** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -6980,7 +6980,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **stack traces**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -6998,7 +6998,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **stack traces**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -7016,7 +7016,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** stack traces
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **stack traces** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -7034,7 +7034,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Explain the idea of **designing reliable error handling** in your own words. Identify what problem it solves and give one everyday example. Can you explain **designing reliable error handling** simply, without using a framework or a library?
 
@@ -7052,7 +7052,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **designing reliable error handling**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -7070,7 +7070,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **designing reliable error handling**. Keep it focused on one behavior. Can you demonstrate **designing reliable error handling** with a short working snippet?
 
@@ -7088,7 +7088,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Extend your example of **designing reliable error handling** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -7106,7 +7106,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Test **designing reliable error handling** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -7124,7 +7124,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Turn your example of **designing reliable error handling** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -7142,7 +7142,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Combine **designing reliable error handling** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -7160,7 +7160,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **designing reliable error handling**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -7178,7 +7178,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **designing reliable error handling**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -7196,7 +7196,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** designing reliable error handling
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **designing reliable error handling** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -7216,7 +7216,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Explain the idea of **named exports** in your own words. Identify what problem it solves and give one everyday example. Can you explain **named exports** simply, without using a framework or a library?
 
@@ -7234,7 +7234,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **named exports**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -7252,7 +7252,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **named exports**. Keep it focused on one behavior. Can you demonstrate **named exports** with a short working snippet?
 
@@ -7270,7 +7270,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Extend your example of **named exports** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -7288,7 +7288,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Test **named exports** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -7306,7 +7306,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Turn your example of **named exports** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -7324,7 +7324,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Combine **named exports** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -7342,7 +7342,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **named exports**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -7360,7 +7360,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **named exports**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -7378,7 +7378,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** named exports
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **named exports** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -7396,7 +7396,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Explain the idea of **default exports** in your own words. Identify what problem it solves and give one everyday example. Can you explain **default exports** simply, without using a framework or a library?
 
@@ -7414,7 +7414,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **default exports**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -7432,7 +7432,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **default exports**. Keep it focused on one behavior. Can you demonstrate **default exports** with a short working snippet?
 
@@ -7450,7 +7450,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Extend your example of **default exports** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -7468,7 +7468,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Test **default exports** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -7486,7 +7486,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Turn your example of **default exports** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -7504,7 +7504,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Combine **default exports** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -7522,7 +7522,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **default exports**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -7540,7 +7540,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **default exports**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -7558,7 +7558,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** default exports
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **default exports** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -7576,7 +7576,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Explain the idea of **named imports** in your own words. Identify what problem it solves and give one everyday example. Can you explain **named imports** simply, without using a framework or a library?
 
@@ -7594,7 +7594,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **named imports**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -7612,7 +7612,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **named imports**. Keep it focused on one behavior. Can you demonstrate **named imports** with a short working snippet?
 
@@ -7630,7 +7630,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Extend your example of **named imports** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -7648,7 +7648,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Test **named imports** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -7666,7 +7666,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Turn your example of **named imports** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -7684,7 +7684,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Combine **named imports** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -7702,7 +7702,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **named imports**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -7720,7 +7720,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **named imports**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -7738,7 +7738,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** named imports
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **named imports** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -7756,7 +7756,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Explain the idea of **renaming imports** in your own words. Identify what problem it solves and give one everyday example. Can you explain **renaming imports** simply, without using a framework or a library?
 
@@ -7774,7 +7774,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **renaming imports**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -7792,7 +7792,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **renaming imports**. Keep it focused on one behavior. Can you demonstrate **renaming imports** with a short working snippet?
 
@@ -7810,7 +7810,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Extend your example of **renaming imports** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -7828,7 +7828,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Test **renaming imports** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -7846,7 +7846,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Turn your example of **renaming imports** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -7864,7 +7864,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Combine **renaming imports** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -7882,7 +7882,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **renaming imports**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -7900,7 +7900,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **renaming imports**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -7918,7 +7918,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** renaming imports
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **renaming imports** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -7936,7 +7936,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Explain the idea of **module scope** in your own words. Identify what problem it solves and give one everyday example. Can you explain **module scope** simply, without using a framework or a library?
 
@@ -7954,7 +7954,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **module scope**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -7972,7 +7972,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **module scope**. Keep it focused on one behavior. Can you demonstrate **module scope** with a short working snippet?
 
@@ -7990,7 +7990,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Extend your example of **module scope** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -8008,7 +8008,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Test **module scope** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -8026,7 +8026,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Turn your example of **module scope** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -8044,7 +8044,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Combine **module scope** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -8062,7 +8062,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **module scope**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -8080,7 +8080,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **module scope**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -8098,7 +8098,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** module scope
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **module scope** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -8116,7 +8116,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Explain the idea of **module side effects** in your own words. Identify what problem it solves and give one everyday example. Can you explain **module side effects** simply, without using a framework or a library?
 
@@ -8134,7 +8134,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **module side effects**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -8152,7 +8152,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **module side effects**. Keep it focused on one behavior. Can you demonstrate **module side effects** with a short working snippet?
 
@@ -8170,7 +8170,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Extend your example of **module side effects** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -8188,7 +8188,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Test **module side effects** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -8206,7 +8206,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Turn your example of **module side effects** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -8224,7 +8224,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Combine **module side effects** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -8242,7 +8242,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **module side effects**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -8260,7 +8260,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **module side effects**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -8278,7 +8278,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** module side effects
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **module side effects** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -8296,7 +8296,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Explain the idea of **circular dependency awareness** in your own words. Identify what problem it solves and give one everyday example. Can you explain **circular dependency awareness** simply, without using a framework or a library?
 
@@ -8314,7 +8314,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **circular dependency awareness**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -8332,7 +8332,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **circular dependency awareness**. Keep it focused on one behavior. Can you demonstrate **circular dependency awareness** with a short working snippet?
 
@@ -8350,7 +8350,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Extend your example of **circular dependency awareness** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -8368,7 +8368,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Test **circular dependency awareness** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -8386,7 +8386,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Turn your example of **circular dependency awareness** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -8404,7 +8404,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Combine **circular dependency awareness** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -8422,7 +8422,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **circular dependency awareness**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -8440,7 +8440,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **circular dependency awareness**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -8458,7 +8458,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** circular dependency awareness
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **circular dependency awareness** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -8476,7 +8476,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Explain the idea of **dynamic import** in your own words. Identify what problem it solves and give one everyday example. Can you explain **dynamic import** simply, without using a framework or a library?
 
@@ -8494,7 +8494,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **dynamic import**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -8512,7 +8512,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **dynamic import**. Keep it focused on one behavior. Can you demonstrate **dynamic import** with a short working snippet?
 
@@ -8530,7 +8530,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Extend your example of **dynamic import** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -8548,7 +8548,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Test **dynamic import** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -8566,7 +8566,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Turn your example of **dynamic import** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -8584,7 +8584,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Combine **dynamic import** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -8602,7 +8602,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **dynamic import**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -8620,7 +8620,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **dynamic import**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -8638,7 +8638,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** dynamic import
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **dynamic import** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -8656,7 +8656,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Explain the idea of **organizing modules** in your own words. Identify what problem it solves and give one everyday example. Can you explain **organizing modules** simply, without using a framework or a library?
 
@@ -8674,7 +8674,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **organizing modules**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -8692,7 +8692,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **organizing modules**. Keep it focused on one behavior. Can you demonstrate **organizing modules** with a short working snippet?
 
@@ -8710,7 +8710,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Extend your example of **organizing modules** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -8728,7 +8728,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Test **organizing modules** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -8746,7 +8746,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Turn your example of **organizing modules** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -8764,7 +8764,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Combine **organizing modules** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -8782,7 +8782,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **organizing modules**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -8800,7 +8800,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **organizing modules**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -8818,7 +8818,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** organizing modules
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **organizing modules** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -8836,7 +8836,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Explain the idea of **building a small multi-file browser app** in your own words. Identify what problem it solves and give one everyday example. Can you explain **building a small multi-file browser app** simply, without using a framework or a library?
 
@@ -8854,7 +8854,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **building a small multi-file browser app**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -8872,7 +8872,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **building a small multi-file browser app**. Keep it focused on one behavior. Can you demonstrate **building a small multi-file browser app** with a short working snippet?
 
@@ -8890,7 +8890,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Extend your example of **building a small multi-file browser app** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -8908,7 +8908,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Test **building a small multi-file browser app** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -8926,7 +8926,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Turn your example of **building a small multi-file browser app** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -8944,7 +8944,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Combine **building a small multi-file browser app** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -8962,7 +8962,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **building a small multi-file browser app**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -8980,7 +8980,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **building a small multi-file browser app**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -8998,7 +8998,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** building a small multi-file browser app
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **building a small multi-file browser app** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -9018,7 +9018,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Explain the idea of **synchronous execution order** in your own words. Identify what problem it solves and give one everyday example. Can you explain **synchronous execution order** simply, without using a framework or a library?
 
@@ -9036,7 +9036,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **synchronous execution order**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -9054,7 +9054,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **synchronous execution order**. Keep it focused on one behavior. Can you demonstrate **synchronous execution order** with a short working snippet?
 
@@ -9072,7 +9072,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Extend your example of **synchronous execution order** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -9090,7 +9090,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Test **synchronous execution order** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -9108,7 +9108,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Turn your example of **synchronous execution order** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -9126,7 +9126,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Combine **synchronous execution order** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -9144,7 +9144,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **synchronous execution order**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -9162,7 +9162,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **synchronous execution order**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -9180,7 +9180,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** synchronous execution order
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **synchronous execution order** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -9198,7 +9198,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Explain the idea of **setTimeout and task queue** in your own words. Identify what problem it solves and give one everyday example. Can you explain **setTimeout and task queue** simply, without using a framework or a library?
 
@@ -9216,7 +9216,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **setTimeout and task queue**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -9234,7 +9234,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **setTimeout and task queue**. Keep it focused on one behavior. Can you demonstrate **setTimeout and task queue** with a short working snippet?
 
@@ -9252,7 +9252,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Extend your example of **setTimeout and task queue** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -9270,7 +9270,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Test **setTimeout and task queue** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -9288,7 +9288,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Turn your example of **setTimeout and task queue** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -9306,7 +9306,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Combine **setTimeout and task queue** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -9324,7 +9324,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **setTimeout and task queue**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -9342,7 +9342,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **setTimeout and task queue**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -9360,7 +9360,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** setTimeout and task queue
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **setTimeout and task queue** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -9378,7 +9378,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Explain the idea of **Promise creation** in your own words. Identify what problem it solves and give one everyday example. Can you explain **Promise creation** simply, without using a framework or a library?
 
@@ -9396,7 +9396,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **Promise creation**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -9414,7 +9414,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **Promise creation**. Keep it focused on one behavior. Can you demonstrate **Promise creation** with a short working snippet?
 
@@ -9432,7 +9432,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Extend your example of **Promise creation** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -9450,7 +9450,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Test **Promise creation** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -9468,7 +9468,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Turn your example of **Promise creation** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -9486,7 +9486,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Combine **Promise creation** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -9504,7 +9504,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **Promise creation**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -9522,7 +9522,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **Promise creation**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -9540,7 +9540,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** Promise creation
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **Promise creation** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -9558,7 +9558,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Explain the idea of **then and catch** in your own words. Identify what problem it solves and give one everyday example. Can you explain **then and catch** simply, without using a framework or a library?
 
@@ -9576,7 +9576,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **then and catch**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -9594,7 +9594,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **then and catch**. Keep it focused on one behavior. Can you demonstrate **then and catch** with a short working snippet?
 
@@ -9612,7 +9612,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Extend your example of **then and catch** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -9630,7 +9630,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Test **then and catch** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -9648,7 +9648,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Turn your example of **then and catch** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -9666,7 +9666,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Combine **then and catch** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -9684,7 +9684,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **then and catch**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -9702,7 +9702,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **then and catch**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -9720,7 +9720,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** then and catch
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **then and catch** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -9738,7 +9738,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Explain the idea of **Promise chaining** in your own words. Identify what problem it solves and give one everyday example. Can you explain **Promise chaining** simply, without using a framework or a library?
 
@@ -9756,7 +9756,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **Promise chaining**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -9774,7 +9774,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **Promise chaining**. Keep it focused on one behavior. Can you demonstrate **Promise chaining** with a short working snippet?
 
@@ -9792,7 +9792,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Extend your example of **Promise chaining** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -9810,7 +9810,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Test **Promise chaining** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -9828,7 +9828,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Turn your example of **Promise chaining** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -9846,7 +9846,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Combine **Promise chaining** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -9864,7 +9864,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **Promise chaining**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -9882,7 +9882,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **Promise chaining**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -9900,7 +9900,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** Promise chaining
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **Promise chaining** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -9918,7 +9918,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Explain the idea of **Promise.all** in your own words. Identify what problem it solves and give one everyday example. Can you explain **Promise.all** simply, without using a framework or a library?
 
@@ -9936,7 +9936,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **Promise.all**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -9954,7 +9954,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **Promise.all**. Keep it focused on one behavior. Can you demonstrate **Promise.all** with a short working snippet?
 
@@ -9972,7 +9972,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Extend your example of **Promise.all** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -9990,7 +9990,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Test **Promise.all** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -10008,7 +10008,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Turn your example of **Promise.all** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -10026,7 +10026,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Combine **Promise.all** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -10044,7 +10044,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **Promise.all**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -10062,7 +10062,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **Promise.all**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -10080,7 +10080,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** Promise.all
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **Promise.all** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -10098,7 +10098,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Explain the idea of **Promise.allSettled** in your own words. Identify what problem it solves and give one everyday example. Can you explain **Promise.allSettled** simply, without using a framework or a library?
 
@@ -10116,7 +10116,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **Promise.allSettled**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -10134,7 +10134,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **Promise.allSettled**. Keep it focused on one behavior. Can you demonstrate **Promise.allSettled** with a short working snippet?
 
@@ -10152,7 +10152,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Extend your example of **Promise.allSettled** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -10170,7 +10170,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Test **Promise.allSettled** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -10188,7 +10188,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Turn your example of **Promise.allSettled** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -10206,7 +10206,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Combine **Promise.allSettled** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -10224,7 +10224,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **Promise.allSettled**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -10242,7 +10242,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **Promise.allSettled**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -10260,7 +10260,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** Promise.allSettled
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **Promise.allSettled** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -10278,7 +10278,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Explain the idea of **async functions** in your own words. Identify what problem it solves and give one everyday example. Can you explain **async functions** simply, without using a framework or a library?
 
@@ -10296,7 +10296,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **async functions**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -10314,7 +10314,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **async functions**. Keep it focused on one behavior. Can you demonstrate **async functions** with a short working snippet?
 
@@ -10332,7 +10332,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Extend your example of **async functions** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -10350,7 +10350,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Test **async functions** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -10368,7 +10368,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Turn your example of **async functions** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -10386,7 +10386,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Combine **async functions** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -10404,7 +10404,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **async functions**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -10422,7 +10422,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **async functions**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -10440,7 +10440,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** async functions
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **async functions** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -10458,7 +10458,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Explain the idea of **await and error handling** in your own words. Identify what problem it solves and give one everyday example. Can you explain **await and error handling** simply, without using a framework or a library?
 
@@ -10476,7 +10476,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **await and error handling**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -10494,7 +10494,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **await and error handling**. Keep it focused on one behavior. Can you demonstrate **await and error handling** with a short working snippet?
 
@@ -10512,7 +10512,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Extend your example of **await and error handling** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -10530,7 +10530,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Test **await and error handling** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -10548,7 +10548,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Turn your example of **await and error handling** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -10566,7 +10566,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Combine **await and error handling** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -10584,7 +10584,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **await and error handling**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -10602,7 +10602,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **await and error handling**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -10620,7 +10620,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** await and error handling
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **await and error handling** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -10638,7 +10638,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Explain the idea of **race conditions and cancellation with AbortController** in your own words. Identify what problem it solves and give one everyday example. Can you explain **race conditions and cancellation with AbortController** simply, without using a framework or a library?
 
@@ -10656,7 +10656,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **race conditions and cancellation with AbortController**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -10674,7 +10674,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **race conditions and cancellation with AbortController**. Keep it focused on one behavior. Can you demonstrate **race conditions and cancellation with AbortController** with a short working snippet?
 
@@ -10692,7 +10692,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Extend your example of **race conditions and cancellation with AbortController** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -10710,7 +10710,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Test **race conditions and cancellation with AbortController** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -10728,7 +10728,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Turn your example of **race conditions and cancellation with AbortController** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -10746,7 +10746,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Combine **race conditions and cancellation with AbortController** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -10764,7 +10764,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **race conditions and cancellation with AbortController**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -10782,7 +10782,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **race conditions and cancellation with AbortController**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -10800,7 +10800,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** race conditions and cancellation with AbortController
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **race conditions and cancellation with AbortController** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -10814,13 +10814,13 @@
 
 ---
 
-## Track 21: DOM events and forms
+## Track 21: DOM and browser-native APIs
 
 ### 2001. Challenge 21.1
 
 **Level:** Beginner (1/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Explain the idea of **selecting DOM elements** in your own words. Identify what problem it solves and give one everyday example. Can you explain **selecting DOM elements** simply, without using a framework or a library?
 
@@ -10838,7 +10838,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **selecting DOM elements**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -10856,7 +10856,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **selecting DOM elements**. Keep it focused on one behavior. Can you demonstrate **selecting DOM elements** with a short working snippet?
 
@@ -10874,7 +10874,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Extend your example of **selecting DOM elements** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -10892,7 +10892,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Test **selecting DOM elements** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -10910,7 +10910,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Turn your example of **selecting DOM elements** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -10928,7 +10928,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Combine **selecting DOM elements** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -10946,7 +10946,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **selecting DOM elements**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -10964,7 +10964,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **selecting DOM elements**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -10982,7 +10982,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** selecting DOM elements
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **selecting DOM elements** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -11000,7 +11000,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Explain the idea of **reading and changing text** in your own words. Identify what problem it solves and give one everyday example. Can you explain **reading and changing text** simply, without using a framework or a library?
 
@@ -11018,7 +11018,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **reading and changing text**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -11036,7 +11036,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **reading and changing text**. Keep it focused on one behavior. Can you demonstrate **reading and changing text** with a short working snippet?
 
@@ -11054,7 +11054,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Extend your example of **reading and changing text** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -11072,7 +11072,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Test **reading and changing text** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -11090,7 +11090,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Turn your example of **reading and changing text** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -11108,7 +11108,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Combine **reading and changing text** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -11126,7 +11126,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **reading and changing text**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -11144,7 +11144,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **reading and changing text**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -11162,7 +11162,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** reading and changing text
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **reading and changing text** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -11180,7 +11180,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Explain the idea of **changing classes and styles** in your own words. Identify what problem it solves and give one everyday example. Can you explain **changing classes and styles** simply, without using a framework or a library?
 
@@ -11198,7 +11198,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **changing classes and styles**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -11216,7 +11216,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **changing classes and styles**. Keep it focused on one behavior. Can you demonstrate **changing classes and styles** with a short working snippet?
 
@@ -11234,7 +11234,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Extend your example of **changing classes and styles** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -11252,7 +11252,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Test **changing classes and styles** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -11270,7 +11270,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Turn your example of **changing classes and styles** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -11288,7 +11288,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Combine **changing classes and styles** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -11306,7 +11306,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **changing classes and styles**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -11324,7 +11324,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **changing classes and styles**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -11342,7 +11342,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** changing classes and styles
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **changing classes and styles** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -11360,7 +11360,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Explain the idea of **creating and removing elements** in your own words. Identify what problem it solves and give one everyday example. Can you explain **creating and removing elements** simply, without using a framework or a library?
 
@@ -11378,7 +11378,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **creating and removing elements**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -11396,7 +11396,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **creating and removing elements**. Keep it focused on one behavior. Can you demonstrate **creating and removing elements** with a short working snippet?
 
@@ -11414,7 +11414,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Extend your example of **creating and removing elements** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -11432,7 +11432,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Test **creating and removing elements** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -11450,7 +11450,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Turn your example of **creating and removing elements** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -11468,7 +11468,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Combine **creating and removing elements** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -11486,7 +11486,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **creating and removing elements**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -11504,7 +11504,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **creating and removing elements**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -11522,7 +11522,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** creating and removing elements
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **creating and removing elements** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -11540,7 +11540,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Explain the idea of **event listeners** in your own words. Identify what problem it solves and give one everyday example. Can you explain **event listeners** simply, without using a framework or a library?
 
@@ -11558,7 +11558,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **event listeners**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -11576,7 +11576,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **event listeners**. Keep it focused on one behavior. Can you demonstrate **event listeners** with a short working snippet?
 
@@ -11594,7 +11594,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Extend your example of **event listeners** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -11612,7 +11612,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Test **event listeners** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -11630,7 +11630,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Turn your example of **event listeners** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -11648,7 +11648,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Combine **event listeners** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -11666,7 +11666,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **event listeners**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -11684,7 +11684,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **event listeners**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -11702,7 +11702,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** event listeners
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **event listeners** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -11720,7 +11720,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Explain the idea of **event object and targets** in your own words. Identify what problem it solves and give one everyday example. Can you explain **event object and targets** simply, without using a framework or a library?
 
@@ -11738,7 +11738,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **event object and targets**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -11756,7 +11756,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **event object and targets**. Keep it focused on one behavior. Can you demonstrate **event object and targets** with a short working snippet?
 
@@ -11774,7 +11774,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Extend your example of **event object and targets** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -11792,7 +11792,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Test **event object and targets** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -11810,7 +11810,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Turn your example of **event object and targets** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -11828,7 +11828,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Combine **event object and targets** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -11846,7 +11846,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **event object and targets**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -11864,7 +11864,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **event object and targets**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -11882,7 +11882,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** event object and targets
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **event object and targets** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -11900,7 +11900,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Explain the idea of **event bubbling** in your own words. Identify what problem it solves and give one everyday example. Can you explain **event bubbling** simply, without using a framework or a library?
 
@@ -11918,7 +11918,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **event bubbling**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -11936,7 +11936,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **event bubbling**. Keep it focused on one behavior. Can you demonstrate **event bubbling** with a short working snippet?
 
@@ -11954,7 +11954,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Extend your example of **event bubbling** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -11972,7 +11972,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Test **event bubbling** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -11990,7 +11990,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Turn your example of **event bubbling** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -12008,7 +12008,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Combine **event bubbling** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -12026,7 +12026,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **event bubbling**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -12044,7 +12044,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **event bubbling**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -12062,7 +12062,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** event bubbling
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **event bubbling** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -12080,7 +12080,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Explain the idea of **event delegation** in your own words. Identify what problem it solves and give one everyday example. Can you explain **event delegation** simply, without using a framework or a library?
 
@@ -12098,7 +12098,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **event delegation**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -12116,7 +12116,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **event delegation**. Keep it focused on one behavior. Can you demonstrate **event delegation** with a short working snippet?
 
@@ -12134,7 +12134,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Extend your example of **event delegation** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -12152,7 +12152,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Test **event delegation** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -12170,7 +12170,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Turn your example of **event delegation** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -12188,7 +12188,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Combine **event delegation** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -12206,7 +12206,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **event delegation**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -12224,7 +12224,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **event delegation**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -12242,7 +12242,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** event delegation
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **event delegation** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -12260,7 +12260,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Explain the idea of **form input and validation** in your own words. Identify what problem it solves and give one everyday example. Can you explain **form input and validation** simply, without using a framework or a library?
 
@@ -12278,7 +12278,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **form input and validation**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -12296,7 +12296,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **form input and validation**. Keep it focused on one behavior. Can you demonstrate **form input and validation** with a short working snippet?
 
@@ -12314,7 +12314,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Extend your example of **form input and validation** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -12332,7 +12332,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Test **form input and validation** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -12350,7 +12350,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Turn your example of **form input and validation** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -12368,7 +12368,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Combine **form input and validation** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -12386,7 +12386,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **form input and validation**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -12404,7 +12404,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **form input and validation**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -12422,7 +12422,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** form input and validation
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **form input and validation** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
@@ -12440,7 +12440,7 @@
 
 **Level:** Beginner (1/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Explain the idea of **building an interactive vanilla JS widget** in your own words. Identify what problem it solves and give one everyday example. Can you explain **building an interactive vanilla JS widget** simply, without using a framework or a library?
 
@@ -12458,7 +12458,7 @@
 
 **Level:** Beginner (2/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Predict the result of a short JavaScript example that uses **building an interactive vanilla JS widget**. Then write your own example and show its output. What will your code output, and why does JavaScript produce that result?
 
@@ -12476,7 +12476,7 @@
 
 **Level:** Easy (3/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Write the smallest runnable JavaScript program that demonstrates **building an interactive vanilla JS widget**. Keep it focused on one behavior. Can you demonstrate **building an interactive vanilla JS widget** with a short working snippet?
 
@@ -12494,7 +12494,7 @@
 
 **Level:** Easy (4/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Extend your example of **building an interactive vanilla JS widget** with two different inputs or use cases. Explain how the result changes. How does your implementation behave with a second, different example?
 
@@ -12512,7 +12512,7 @@
 
 **Level:** Pre-intermediate (5/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Test **building an interactive vanilla JS widget** with empty, missing, unusual, or boundary values where they make sense. Decide and demonstrate the expected behavior. Which edge cases could surprise a beginner, and what should happen for each one?
 
@@ -12530,7 +12530,7 @@
 
 **Level:** Intermediate (6/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Turn your example of **building an interactive vanilla JS widget** into a small reusable function. Keep the implementation readable and demonstrate it with several calls. How can you make this behavior reusable without adding a library or unnecessary complexity?
 
@@ -12548,7 +12548,7 @@
 
 **Level:** Upper-intermediate (7/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Combine **building an interactive vanilla JS widget** with another core JavaScript concept to solve a small practical task. Explain the data flow. Can you use this concept with another JavaScript feature to solve a realistic small problem?
 
@@ -12566,7 +12566,7 @@
 
 **Level:** Advanced (8/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Inspect or create a deliberately faulty example involving **building an interactive vanilla JS widget**. Reproduce the bug, explain the cause, and correct it. What common mistake can break this code, and how will you prove your fix works?
 
@@ -12584,7 +12584,7 @@
 
 **Level:** Expert (9/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Compare two vanilla JavaScript approaches to **building an interactive vanilla JS widget**. Explain differences in readability, behavior, and trade-offs, using examples. Which approach would you choose for this case, and what would make the alternative preferable?
 
@@ -12602,7 +12602,7 @@
 
 **Level:** Master (10/10)
 
-**Topic:** building an interactive vanilla JS widget
+**Topic:** undefined
 
 **Question:** Build a small standalone project centered on **building an interactive vanilla JS widget** using only JavaScript language features and browser-native APIs when needed. Document how to run it and demonstrate important cases. Can you build a complete mini-project that demonstrates mastery of this topic without using a framework or external library?
 
