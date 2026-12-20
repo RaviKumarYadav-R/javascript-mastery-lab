@@ -54,7 +54,7 @@ The original challenge bank uses ten progressive prompt patterns per topic. Ther
 - [x] Day 1, Questions 0101–0200.
 - [x] Day 1, Questions 0201–0300.
 - [x] Day 2, Questions 0301–0600.
-- [ ] Day 3, Questions 0601–0900.
+- [x] Day 3, Questions 0601–0900 — [Detailed solutions](day-3/track-07/0601-0900.md)
 - [ ] Day 4, Questions 0901–1200.
 - [ ] Day 5, Questions 1201–1500.
 - [ ] Day 6, Questions 1501–1800.
