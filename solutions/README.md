@@ -48,7 +48,8 @@ The original challenge bank uses ten progressive prompt patterns per topic. Ther
 
 - [x] Seven-day allocation defined.
 - [x] Day 1, Questions 0001–0010: first detailed solution batch published.
-- [ ] Day 1, Questions 0011–0300.
+- [x] Day 1, Questions 0011–0020.
+- [ ] Day 1, Questions 0021–0300.
 - [ ] Day 2, Questions 0301–0600.
 - [ ] Day 3, Questions 0601–0900.
 - [ ] Day 4, Questions 0901–1200.
