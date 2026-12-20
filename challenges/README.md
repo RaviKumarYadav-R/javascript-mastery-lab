@@ -2,6 +2,8 @@
 
 A progressive challenge bank for learning **Vanilla JavaScript only**, from absolute beginner to master level.
 
+**New to problem solving?** Complete the [7-Day Vanilla JavaScript Problem-Solving Programme](../learning-guides/7-day-problem-solving/README.md) first. It teaches how to understand a prompt, specify requirements, identify edge cases, write pseudocode, implement, test, debug, and review.
+
 ## Strict scope
 
 Included:
@@ -40,20 +42,26 @@ Every topic has ten progressively harder questions:
 | [Collection 3](./collection-3.md) | this/prototypes through Browser-native APIs | 700 |
 | **Total** | **21 Vanilla JavaScript tracks** | **2,100** |
 
-## How to practise
+## How to practise each challenge
 
 1. Read the English question and Hinglish explanation.
-2. Try to solve it yourself before asking for a solution.
-3. Use browser DevTools Console or a plain HTML file with a `<script>` tag.
-4. Do not use a framework or external package.
-5. Run the code, inspect the output, and explain why it works.
-6. Move to the next difficulty only when you can explain your solution.
+2. Restate the problem in your own words.
+3. Identify the objective, input, output, rules, and constraints.
+4. List assumptions and relevant edge cases.
+5. Write pseudocode before JavaScript.
+6. Implement without copying a solution.
+7. Test normal, boundary, invalid, and unusual inputs.
+8. Debug failures and explain the cause.
+9. Review readability, mutation, and complexity.
+10. Record what you learned before moving on.
+
+Use the analysis, algorithm, test, and review templates in the [7-Day Problem-Solving Programme](../learning-guides/7-day-problem-solving/README.md).
 
 ## Recommended setup
 
 - A modern browser (Chrome, Firefox, or Edge).
 - Browser DevTools Console.
 - A code editor such as VS Code.
-- For DOM and browser API challenges, create a plain `index.html` and `script.js`.
+- For DOM and browser API challenges, create a plain index.html and script.js.
 
 No build tool is required for the core challenge bank.
