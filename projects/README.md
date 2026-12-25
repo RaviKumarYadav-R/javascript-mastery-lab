@@ -1,5 +1,10 @@
 # Portfolio Projects
 
+## Progressive project challenge bank
+
+Start with **[30 Vanilla JavaScript Project Challenges](./PROJECT-CHALLENGES.md)**. The track progresses from beginner DOM exercises to advanced browser applications and six portfolio capstones. Every challenge includes requirements, acceptance tests, and stretch goals. It is intentionally browser-native: HTML, CSS, Vanilla JavaScript, and Web APIs only.
+
+
 Build these in order. Each project is a specification, not a copy-paste tutorial. Create a separate directory per project and document setup, decisions, limitations and test commands.
 
 ## Project 1 — CLI Task Manager
