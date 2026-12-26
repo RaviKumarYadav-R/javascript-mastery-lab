@@ -1,5 +1,9 @@
 # Portfolio Projects
 
+## Extended project challenge bank
+
+Continue with **[Projects 31–60](./PROJECT-CHALLENGES-31-60.md)**. This second volume adds 30 new projects focused on date/time, Canvas, media, IndexedDB, Web Workers, URL state, browser security concepts, testing, offline-first design, and larger Vanilla JavaScript capstones.
+
 ## Progressive project challenge bank
 
 Start with **[30 Vanilla JavaScript Project Challenges](./PROJECT-CHALLENGES.md)**. The track progresses from beginner DOM exercises to advanced browser applications and six portfolio capstones. Every challenge includes requirements, acceptance tests, and stretch goals. It is intentionally browser-native: HTML, CSS, Vanilla JavaScript, and Web APIs only.
